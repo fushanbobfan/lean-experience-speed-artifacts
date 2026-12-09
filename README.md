@@ -83,7 +83,7 @@ The replay caches (rebuilt by the code), the pilot runs made before the first re
 
 The code is released under the MIT License (`LICENSE`). The theorem statements, goals and proofs in `data/` and
 `phase2/data/` come from [Mathlib](https://github.com/leanprover-community/mathlib4), which is released under the Apache
-License 2.0.
+License 2.0 (`NOTICE`).
 
 ## Acknowledgments
 

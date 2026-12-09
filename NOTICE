@@ -1,0 +1,5 @@
+The theorem statements, goals and proofs in data/ and phase2/data/ are extracted from Mathlib
+(https://github.com/leanprover-community/mathlib4), the Lean mathematical library developed by the Mathlib community and
+released under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+Everything else in this repository is released under the MIT License (see LICENSE).
