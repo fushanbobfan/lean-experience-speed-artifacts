@@ -1,0 +1,203 @@
+{
+ "title": "Does experience shorten proof search in Lean? Levin tree search with a statement-similarity memory",
+ "question": "On Mathlib theorems posed by the proof-graphs harness, does Levin tree search reach the first Lean-accepted proof in fewer tactic calls when its proposer moves probability toward the tactics that closed the most similar goals in a separate experience slice, compared with a uniform proposer over the same tactic pool and with a control that moves the same probability toward the tactics of random experience proofs?",
+ "background": "Achille and Soatto, 'AI Agents as Universal Task Solvers' (arXiv:2510.12066v2), Theorem 1.1 ('Information is Speed'): the maximum log speed-up a task-universal solver gains from past experience in finding a solution equals the algorithmic information the solution shares with that experience. For a fixed search system, Theorem 4.2 states it as an identity on proper time (path length over path probability): the log ratio of the proper times without and with the experience equals the bits the experience removes from the solution's code length, and Levin tree search finds a solution within twice its proper time (Lemma 2.5). Lean makes the verifier exact. The proof-graphs harness (preregistered experiments search-v0.1 to v0.13) used breadth-first search and proposers that return tactic lists without probabilities; this study adds the probabilities and the memory. The Experience-Guided Reasoner (Stein et al., arXiv:2511.11519) reports costs falling as experience accumulates on AIME 2025, 3-SAT and Big Bench Extra Hard tasks.",
+ "unit": "One theorem posed by the harness as an example in its module context with its proof removed (proof-graphs scripts/search_harness.py:266-271).",
+ "slices": "Mathlib modules outside the harness's excluded directories, sorted by name (proof-graphs run_mathlib_slice.population, 7,835 modules), every 50th from index 0 (slice 1, test: explore), 25 (slice 2, test: confirm), 10 (slice 3, experience) and 35 (slice 4, experience); no module lies in two slices. Tasks follow the harness's rule: one `by` block of 3 to 20 steps, not generated (slices 1 and 2: proof-graphs experiments/search-v0.3, holdout-v0.1 and search-v0.11 task lists; slices 3 and 4: data/slice{3,4}-tasks.json from scripts/build_slice.py with the harness's extractor and counter).",
+ "data": "data/experience-slice{1,2,3,4}.jsonl from scripts/extract_experience.py: for every task, whether the harness can pose it, its root goal as Lean prints it, and the tactic lines of its human Mathlib proof (proof text located by Lean's declaration ranges, lines split by experience_speed/proof_text.py). Only posable tasks enter the study. data/slice{3,4}-found.jsonl from scripts/search_experience.py: a uniform search with the study's pool, budget and tie order on every posable theorem of the experience slices.",
+ "experience": "The proofs in data/slice3-found.jsonl and data/slice4-found.jsonl, each with the root goal of its theorem: the same for every fold and arm. The online arm adds the proofs it finds along the fold's test sequence.",
+ "pool": "MENU (proof-graphs scripts/search_harness.py:40-42, 26 tactics), then every tactic line that occurs in slice 3's human proofs in at least 2 distinct modules: the same for every fold.",
+ "folds": "Seeds are folds. Explore seeds 1-5: a 5-fold partition of slice 1's modules; confirm seeds 101-105: of slice 2's modules. The partition sorts the module names, shuffles them with random.Random(20261022) and cuts the list into five near-equal parts (experience_speed/folds.py). A fold's test sequence is its modules in the shuffled order, each module's theorems in source order. On slice 1, the 30 pilot theorems are never test theorems.",
+ "search": "Levin tree search over (state, tactic) pairs (experience_speed/search.py): the pair whose child minimizes depth / pi is applied next, where pi is the product of the proposer's probabilities along the path. Ties go by insertion order, and each state's tactics are inserted in one shuffle of the pool per theorem (random.Random seeded from SHA-256 of 'order' and the theorem id), the same for every arm, so the uniform arm carries no ordering prior. A state whose canonical goals (harness canonical_goal) were already reached is not expanded again. A closing tactic counts only when the whole script re-checks from the statement (harness ModuleSession.verify).",
+ "cost": "Tactic calls up to and including the accepted closing call. A tactic that times out (60 s wall clock, harness LeanRepl) counts as one failed call; the theorem is posed again and proof states are rebuilt by replaying their paths, which are not counted; a path that no longer replays counts as a failed call. The theorems of a module are posed in source order on one Lean session, and each theorem is searched by the four arms in turn, sharing one cache of tactic results, so each (path, tactic) runs in Lean once; each arm's cost is counted as that arm makes the calls.",
+ "arms": {
+  "uniform": {
+   "policy": "uniform over the pool",
+   "budget_tactic_calls": 512
+  },
+  "memory": {
+   "policy": "(1 - lambda) / |pool| + lambda * q, where q averages, over the k experience proofs whose root goals are most similar to the current first goal, each proof's tactic frequencies within the pool; proofs that use no pool tactic are skipped, and with none left q is uniform",
+   "k": 8,
+   "lambda": 0.5,
+   "min_modules": 2,
+   "similarity": "TF-IDF cosine over the goal's mathematical content (experience_speed/tfidf.py): its identifiers and mathematical symbols without the names its hypothesis lines declare, single-letter names, punctuation, inaccessible-name marks, universe names and the words Type, Sort, Prop, inst and ⊢; ties keep the experience order",
+   "budget_tactic_calls": 512
+  },
+  "memory_online": {
+   "policy": "as memory; after each test theorem, a proof this arm found joins its experience, labelled as found",
+   "k": 8,
+   "lambda": 0.5,
+   "budget_tactic_calls": 512
+  },
+  "control": {
+   "policy": "as memory, with the k experience proofs drawn for each state by random.Random seeded from SHA-256 of (seed, theorem, goals)",
+   "k": 8,
+   "lambda": 0.5,
+   "budget_tactic_calls": 512
+  }
+ },
+ "metrics": {
+  "mean_log2_calls": "Mean over the fold's analysis set of log2(tactic calls to the first accepted proof), a failure counted as the budget. Analysis set: the fold's test theorems proved within the budget by at least one arm.",
+  "mean_log2_calls_second_half": "The same over the analysis-set theorems in the second half of the fold's test sequence.",
+  "proved_fraction": "Fraction of the fold's searched test theorems proved within the budget."
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "The memory arm needs fewer tactic calls than the uniform arm.",
+   "metric": "mean_log2_calls",
+   "test": "paired_t",
+   "compare": [
+    "memory",
+    "uniform"
+   ],
+   "direction": "less"
+  },
+  {
+   "id": "H2",
+   "statement": "The memory arm needs fewer tactic calls than the control arm.",
+   "metric": "mean_log2_calls",
+   "test": "paired_t",
+   "compare": [
+    "memory",
+    "control"
+   ],
+   "direction": "less"
+  },
+  {
+   "id": "H3",
+   "statement": "On the second half of each fold's test sequence, the online memory arm needs fewer tactic calls than the static memory arm.",
+   "metric": "mean_log2_calls_second_half",
+   "test": "paired_t",
+   "compare": [
+    "memory_online",
+    "memory"
+   ],
+   "direction": "less"
+  }
+ ],
+ "alpha": 0.05,
+ "explore_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "confirm_seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "secondary_metrics": [
+  "proved_fraction_64, _128, _256, _512 per arm: whether the uniform arm catches up as the budget grows (the savant regime)",
+  "for the memory, online and control arms, over theorems both the arm and the uniform arm proved: mean_bits_removed, log2 pi_arm(proof) - log2 pi_uniform(proof); mean_log2_speedup over the uniform arm; corr_bits_speedup; and mean_shared_bits, 8 * (|LZMA(proof)| - |LZMA(experience + proof)| + |LZMA(experience)|) with raw LZMA2 at preset 9e and the experience as the experience proofs' tactic lines. Reported, not tested",
+  "seconds and timeouts per arm; skipped theorems (posing failed during the run)"
+ ],
+ "stopping_rule": "Fixed folds; every registered run is reported, failures, timeouts and skipped theorems included.",
+ "pilot": "Pilot v1 (2026-10-22, 30 slice-1 theorems drawn with random.Random(1022), human Mathlib proofs as the experience, ties in menu order): every arm proved the same 3 of 30, the memory arm never faster (calls at proof 16/84/16 uniform against 16/90/17 memory), 87 s per theorem. The found proofs were exact?, exact? and intro x then aesop: search tactics that human proofs do not contain, so the memory halved their probability, and ties in menu order gave the uniform arm the menu designer's prior. Hence this version: experience from the search's own proofs on slice 3, and a per-theorem shuffle for ties. Pilot v2 reruns the same 30 theorems with every arm at budget 512 (scripts/pilot.py). The rule, fixed before it ran: the budget is 512, or 256 if 512 projects more than 96 hours for all ten folds; if 256 still projects more, each fold's test sequence is cut to a random.Random(20261023) sample, in sequence order, sized to fit. Pilot v2 (2026-10-22, 09:10-10:06; experience 59 proofs from 1,064 posable slice-3 theorems, pool 99): 111.2 s per theorem, which projects 35.2 h for slice 1's 1,141 test theorems and about 23.5 h for slice 2, 58.7 h in all, so the budget is 512 with every test theorem. Proved: uniform 3, each other arm 4, of 30. Calls at proof on the four theorems any arm proved (uniform / memory / control): unproved / 207 / 111, 47 / 1 / 1, 138 / 100 / 103, 25 / 8 / 1. With 59 experience proofs the control matched the memory, so the experience grows by slice 4 before registration, and pilot v3 reruns the same 30 theorems with experience from slices 3 and 4. Pilot v3 (2026-10-22, 14:00-14:56; experience 149 proofs, of which slice 4 gave 90 from 1,001 posable theorems): 110.4 s per theorem; calls at proof (uniform / memory / control) unproved / 106 / 106, 47 / 53 / 2, 138 / 100 / 100, 25 / 3 / 1. Reading the memory's neighbours showed why it lost to the control: the similarity was driven by variable names, colons and inaccessible-name marks (a, b, α, :, ✝) shared by most statements, while the content tokens (LinearOrder, SuccOrder, Icc, Ioc) found no match. The similarity was therefore restricted to mathematical content, as defined under arms.memory.similarity; this was fixed from the retrieval itself, and the pilot outcomes were not used to choose it. The design is frozen from this version: no pilot v4 is run, and the remaining steps are registration and the registered runs. Pilot rows are not analysed.",
+ "dependencies": [
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\__init__.py",
+   "sha256": "d1863b8a251e6523d7ce23db75cc8ca71823182720697b8a8ad9b9c6a351ddc7"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\checks.py",
+   "sha256": "20642e3e0a37c34bae1f93ee483623295f5106fe002c445cd4e959e23574b460"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\folds.py",
+   "sha256": "9515565dd48ad32dbde67da949560e6662f71af54e4e2d388c13d9c33a359a96"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\inputs.py",
+   "sha256": "48f0b9a32adf859fbb6bc54bb2cb72741482c875b8640dede35ad5d9e3302e15"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\lean_env.py",
+   "sha256": "36508af737431c72b087f0cac842257e308c8185b987c71f8f5092535f8d9c84"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\metrics.py",
+   "sha256": "3159b25d6418341cd14a65358506a0d288497c80394538a44ce159eb791226c9"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\policies.py",
+   "sha256": "6d2d4c8a17be5457b155ff24465cec0289313683407317c8433b917d238dcf85"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\pool.py",
+   "sha256": "99bd194816bfd1775fb53d6384c3294e4d476a8c709ba206b896e6750abb9ff6"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\proof_text.py",
+   "sha256": "538a49c1651b21639223261b3d0afea5fbbb058b67f89caee1a2a518d19670e2"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\search.py",
+   "sha256": "6f6fe6ad47e6d2d67fa7bd321f0c9cce631a6f9a192daa7694bf7be7bab2c283"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\study.py",
+   "sha256": "6a790c15e36a526c7814091afd5fa5b849e5c7fcb6911c3a825f333e1bd9c2ee"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\tfidf.py",
+   "sha256": "4f6115950addcac15dab80c9b1a7da75ab7363c24cbb09a90cce1982ca73cd69"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice1.jsonl",
+   "sha256": "f5c2bd10387772d45b43575425262a2bd6678ef0212bcdef3937f43a2eeea1e9"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice2.jsonl",
+   "sha256": "b2369620c68c0697a70a4ba9773f8a50ba186056659f4bb5dfe4a42e5ef2c35e"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice3.jsonl",
+   "sha256": "94a55755724c6334750ab345db9d358467c4f899013f126392086bd91ec5d917"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice4.jsonl",
+   "sha256": "3993deaac74885cca7efbdb6b43c4fc894618115403068f38dd3f685d7ede6a0"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\slice3-found.jsonl",
+   "sha256": "012734746b3dd1a0651be42e76548ebeab134e2877e067db5d58666d74f00695"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\slice4-found.jsonl",
+   "sha256": "ce64bb8bcb18b7cb74bbd789b307f2bf0ff403fce7293b69453bfc2e38790ee2"
+  },
+  {
+   "path": "D:\\ucla\\Rowling的神奇知识库\\LEAN with Rowling!\\proof-graphs\\scripts\\search_harness.py",
+   "sha256": "9d3371f05e98532b26b384e092c80204ba745d9ae3a09a047f1511ab7deae3b0"
+  },
+  {
+   "path": "D:\\ucla\\Rowling的神奇知识库\\LEAN with Rowling!\\proof-graphs\\scripts\\lean_repl.py",
+   "sha256": "3593c519c260e43e83ad45faf6b315d7c63e6dcec9cfeafda47b2bbc5c6374f4"
+  },
+  {
+   "path": "D:\\ucla\\Rowling的神奇知识库\\LEAN with Rowling!\\proof-graphs\\scripts\\run_linearizations.py",
+   "sha256": "cd7cc1125c94b0af5da05d3d20a77153f88ebac553cb59273506f6b18ef7b41d"
+  }
+ ],
+ "checker_validation": {
+  "command": [
+   "python",
+   "-m",
+   "pytest",
+   "-q",
+   "tests"
+  ],
+  "known_good": "On a hand-built tree with known proposer probabilities, Levin tree search reaches the planted proof after the predicted four calls (uniform: six; with the tie order c, b, a: the other proof), and a whole fold of one-tactic theorems runs all four arms, ranks memory below control below uniform, and resumes from its store.",
+  "known_bad": [
+   "tests/test_search.py::test_fifo_order_is_rejected",
+   "tests/test_cost.py::test_candidate_list_length_is_rejected",
+   "tests/test_memory.py::test_test_proof_in_experience_is_rejected"
+  ]
+ },
+ "deferred": "The model arm (BFS-Prover-V2-7B candidates with token log-probabilities from llama.cpp) and a hosted Claude arm on API credits get a separate registration after the review: no code requests log-probabilities yet, 88.3% of sampled candidates occur once among 16 replies, and 85 of 181 prover-proved tasks repeat an argument-bearing step of their own Mathlib proof."
+}

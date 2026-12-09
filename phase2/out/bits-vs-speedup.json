@@ -1,0 +1,18 @@
+{
+ "explore": {
+  "theorems": 115,
+  "mean_bits": 3.7730710105322927,
+  "mean_log2_speedup": 3.0160555294516302,
+  "ratio_of_means": 0.7993635744019922,
+  "slope_through_origin": 0.7078784165685081,
+  "corr": 0.31818387193538555
+ },
+ "confirm": {
+  "theorems": 47,
+  "mean_bits": 2.9470935991560956,
+  "mean_log2_speedup": 2.3728902701608776,
+  "ratio_of_means": 0.805162846147933,
+  "slope_through_origin": 0.7324293382172783,
+  "corr": 0.6288357503694375
+ }
+}

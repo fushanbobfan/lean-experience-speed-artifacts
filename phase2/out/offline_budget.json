@@ -1,0 +1,3104 @@
+{
+ "theorems": {
+  "explore": 1141,
+  "confirm": 751,
+  "experience_slices": 2065
+ },
+ "experience_proofs": 149,
+ "anatomy": {
+  "explore": {
+   "uniform": {
+    "theorems": 1141,
+    "proved": 115,
+    "calls": 521588,
+    "calls_on_proved": 11620,
+    "share_on_unproved": 0.9777218801046036,
+    "unproved_full_budget": 962,
+    "unproved_frontier_empty": 64,
+    "oracle_calls": 11620
+   },
+   "memory": {
+    "theorems": 1141,
+    "proved": 131,
+    "calls": 510121,
+    "calls_on_proved": 8345,
+    "share_on_unproved": 0.9836411361226062,
+    "unproved_full_budget": 946,
+    "unproved_frontier_empty": 64,
+    "oracle_calls": 8345
+   },
+   "memory_online": {
+    "theorems": 1141,
+    "proved": 134,
+    "calls": 508561,
+    "calls_on_proved": 8321,
+    "share_on_unproved": 0.9836381476361734,
+    "unproved_full_budget": 943,
+    "unproved_frontier_empty": 64,
+    "oracle_calls": 8321
+   },
+   "control": {
+    "theorems": 1141,
+    "proved": 135,
+    "calls": 509898,
+    "calls_on_proved": 10170,
+    "share_on_unproved": 0.980054834496311,
+    "unproved_full_budget": 942,
+    "unproved_frontier_empty": 64,
+    "oracle_calls": 10170
+   }
+  },
+  "confirm": {
+   "uniform": {
+    "theorems": 751,
+    "proved": 48,
+    "calls": 344432,
+    "calls_on_proved": 3458,
+    "share_on_unproved": 0.9899602824360106,
+    "unproved_full_budget": 630,
+    "unproved_frontier_empty": 73,
+    "oracle_calls": 3458
+   },
+   "memory": {
+    "theorems": 751,
+    "proved": 56,
+    "calls": 340429,
+    "calls_on_proved": 3551,
+    "share_on_unproved": 0.9895690437653666,
+    "unproved_full_budget": 622,
+    "unproved_frontier_empty": 73,
+    "oracle_calls": 3551
+   },
+   "memory_online": {
+    "theorems": 751,
+    "proved": 58,
+    "calls": 339271,
+    "calls_on_proved": 3417,
+    "share_on_unproved": 0.9899284053161043,
+    "unproved_full_budget": 620,
+    "unproved_frontier_empty": 73,
+    "oracle_calls": 3417
+   },
+   "control": {
+    "theorems": 751,
+    "proved": 60,
+    "calls": 338599,
+    "calls_on_proved": 3769,
+    "share_on_unproved": 0.9888688389510897,
+    "unproved_full_budget": 618,
+    "unproved_frontier_empty": 73,
+    "oracle_calls": 3769
+   }
+  },
+  "both": {
+   "uniform": {
+    "theorems": 1892,
+    "proved": 163,
+    "calls": 866020,
+    "calls_on_proved": 15078,
+    "share_on_unproved": 0.9825893166439574,
+    "unproved_full_budget": 1592,
+    "unproved_frontier_empty": 137,
+    "oracle_calls": 15078
+   },
+   "memory": {
+    "theorems": 1892,
+    "proved": 187,
+    "calls": 850550,
+    "calls_on_proved": 11896,
+    "share_on_unproved": 0.9860137558050673,
+    "unproved_full_budget": 1568,
+    "unproved_frontier_empty": 137,
+    "oracle_calls": 11896
+   },
+   "memory_online": {
+    "theorems": 1892,
+    "proved": 192,
+    "calls": 847832,
+    "calls_on_proved": 11738,
+    "share_on_unproved": 0.9861552760452542,
+    "unproved_full_budget": 1563,
+    "unproved_frontier_empty": 137,
+    "oracle_calls": 11738
+   },
+   "control": {
+    "theorems": 1892,
+    "proved": 195,
+    "calls": 848497,
+    "calls_on_proved": 13939,
+    "share_on_unproved": 0.9835721281277364,
+    "unproved_full_budget": 1560,
+    "unproved_frontier_empty": 137,
+    "oracle_calls": 13939
+   }
+  }
+ },
+ "frontier": {
+  "explore": {
+   "uniform": [
+    {
+     "budget": 1,
+     "calls": 1141,
+     "proofs": 4
+    },
+    {
+     "budget": 2,
+     "calls": 2278,
+     "proofs": 6
+    },
+    {
+     "budget": 3,
+     "calls": 3413,
+     "proofs": 7
+    },
+    {
+     "budget": 4,
+     "calls": 4547,
+     "proofs": 11
+    },
+    {
+     "budget": 6,
+     "calls": 6802,
+     "proofs": 17
+    },
+    {
+     "budget": 8,
+     "calls": 9049,
+     "proofs": 20
+    },
+    {
+     "budget": 12,
+     "calls": 13528,
+     "proofs": 23
+    },
+    {
+     "budget": 16,
+     "calls": 17998,
+     "proofs": 26
+    },
+    {
+     "budget": 24,
+     "calls": 26856,
+     "proofs": 39
+    },
+    {
+     "budget": 32,
+     "calls": 35643,
+     "proofs": 47
+    },
+    {
+     "budget": 48,
+     "calls": 53091,
+     "proofs": 53
+    },
+    {
+     "budget": 64,
+     "calls": 70409,
+     "proofs": 64
+    },
+    {
+     "budget": 96,
+     "calls": 104609,
+     "proofs": 84
+    },
+    {
+     "budget": 128,
+     "calls": 138296,
+     "proofs": 90
+    },
+    {
+     "budget": 192,
+     "calls": 205503,
+     "proofs": 92
+    },
+    {
+     "budget": 256,
+     "calls": 271217,
+     "proofs": 100
+    },
+    {
+     "budget": 384,
+     "calls": 397713,
+     "proofs": 108
+    },
+    {
+     "budget": 512,
+     "calls": 521588,
+     "proofs": 115
+    }
+   ],
+   "memory": [
+    {
+     "budget": 1,
+     "calls": 1141,
+     "proofs": 46
+    },
+    {
+     "budget": 2,
+     "calls": 2236,
+     "proofs": 69
+    },
+    {
+     "budget": 3,
+     "calls": 3308,
+     "proofs": 73
+    },
+    {
+     "budget": 4,
+     "calls": 4376,
+     "proofs": 76
+    },
+    {
+     "budget": 6,
+     "calls": 6505,
+     "proofs": 80
+    },
+    {
+     "budget": 8,
+     "calls": 8626,
+     "proofs": 83
+    },
+    {
+     "budget": 12,
+     "calls": 12853,
+     "proofs": 85
+    },
+    {
+     "budget": 16,
+     "calls": 17077,
+     "proofs": 85
+    },
+    {
+     "budget": 24,
+     "calls": 25525,
+     "proofs": 85
+    },
+    {
+     "budget": 32,
+     "calls": 33964,
+     "proofs": 88
+    },
+    {
+     "budget": 48,
+     "calls": 50812,
+     "proofs": 88
+    },
+    {
+     "budget": 64,
+     "calls": 67660,
+     "proofs": 88
+    },
+    {
+     "budget": 96,
+     "calls": 101317,
+     "proofs": 90
+    },
+    {
+     "budget": 128,
+     "calls": 134546,
+     "proofs": 111
+    },
+    {
+     "budget": 192,
+     "calls": 200407,
+     "proofs": 114
+    },
+    {
+     "budget": 256,
+     "calls": 264722,
+     "proofs": 120
+    },
+    {
+     "budget": 384,
+     "calls": 388761,
+     "proofs": 128
+    },
+    {
+     "budget": 512,
+     "calls": 510121,
+     "proofs": 131
+    }
+   ],
+   "memory_online": [
+    {
+     "budget": 1,
+     "calls": 1141,
+     "proofs": 60
+    },
+    {
+     "budget": 2,
+     "calls": 2222,
+     "proofs": 74
+    },
+    {
+     "budget": 3,
+     "calls": 3289,
+     "proofs": 78
+    },
+    {
+     "budget": 4,
+     "calls": 4352,
+     "proofs": 79
+    },
+    {
+     "budget": 6,
+     "calls": 6475,
+     "proofs": 82
+    },
+    {
+     "budget": 8,
+     "calls": 8593,
+     "proofs": 87
+    },
+    {
+     "budget": 12,
+     "calls": 12800,
+     "proofs": 91
+    },
+    {
+     "budget": 16,
+     "calls": 17000,
+     "proofs": 91
+    },
+    {
+     "budget": 24,
+     "calls": 25400,
+     "proofs": 91
+    },
+    {
+     "budget": 32,
+     "calls": 33797,
+     "proofs": 93
+    },
+    {
+     "budget": 48,
+     "calls": 50565,
+     "proofs": 93
+    },
+    {
+     "budget": 64,
+     "calls": 67333,
+     "proofs": 93
+    },
+    {
+     "budget": 96,
+     "calls": 100848,
+     "proofs": 94
+    },
+    {
+     "budget": 128,
+     "calls": 133889,
+     "proofs": 115
+    },
+    {
+     "budget": 192,
+     "calls": 199519,
+     "proofs": 116
+    },
+    {
+     "budget": 256,
+     "calls": 263688,
+     "proofs": 124
+    },
+    {
+     "budget": 384,
+     "calls": 387315,
+     "proofs": 128
+    },
+    {
+     "budget": 512,
+     "calls": 508561,
+     "proofs": 134
+    }
+   ],
+   "control": [
+    {
+     "budget": 1,
+     "calls": 1141,
+     "proofs": 49
+    },
+    {
+     "budget": 2,
+     "calls": 2233,
+     "proofs": 62
+    },
+    {
+     "budget": 3,
+     "calls": 3312,
+     "proofs": 64
+    },
+    {
+     "budget": 4,
+     "calls": 4389,
+     "proofs": 69
+    },
+    {
+     "budget": 6,
+     "calls": 6532,
+     "proofs": 72
+    },
+    {
+     "budget": 8,
+     "calls": 8668,
+     "proofs": 75
+    },
+    {
+     "budget": 12,
+     "calls": 12930,
+     "proofs": 77
+    },
+    {
+     "budget": 16,
+     "calls": 17183,
+     "proofs": 78
+    },
+    {
+     "budget": 24,
+     "calls": 25680,
+     "proofs": 79
+    },
+    {
+     "budget": 32,
+     "calls": 34171,
+     "proofs": 80
+    },
+    {
+     "budget": 48,
+     "calls": 51147,
+     "proofs": 80
+    },
+    {
+     "budget": 64,
+     "calls": 68123,
+     "proofs": 80
+    },
+    {
+     "budget": 96,
+     "calls": 101946,
+     "proofs": 89
+    },
+    {
+     "budget": 128,
+     "calls": 135301,
+     "proofs": 106
+    },
+    {
+     "budget": 192,
+     "calls": 201233,
+     "proofs": 115
+    },
+    {
+     "budget": 256,
+     "calls": 265394,
+     "proofs": 123
+    },
+    {
+     "budget": 384,
+     "calls": 388864,
+     "proofs": 130
+    },
+    {
+     "budget": 512,
+     "calls": 509898,
+     "proofs": 135
+    }
+   ]
+  },
+  "confirm": {
+   "uniform": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "proofs": 1
+    },
+    {
+     "budget": 2,
+     "calls": 1501,
+     "proofs": 2
+    },
+    {
+     "budget": 3,
+     "calls": 2250,
+     "proofs": 4
+    },
+    {
+     "budget": 4,
+     "calls": 2997,
+     "proofs": 4
+    },
+    {
+     "budget": 6,
+     "calls": 4490,
+     "proofs": 7
+    },
+    {
+     "budget": 8,
+     "calls": 5976,
+     "proofs": 9
+    },
+    {
+     "budget": 12,
+     "calls": 8938,
+     "proofs": 13
+    },
+    {
+     "budget": 16,
+     "calls": 11884,
+     "proofs": 16
+    },
+    {
+     "budget": 24,
+     "calls": 17752,
+     "proofs": 19
+    },
+    {
+     "budget": 32,
+     "calls": 23601,
+     "proofs": 22
+    },
+    {
+     "budget": 48,
+     "calls": 35194,
+     "proofs": 29
+    },
+    {
+     "budget": 64,
+     "calls": 46721,
+     "proofs": 33
+    },
+    {
+     "budget": 96,
+     "calls": 69595,
+     "proofs": 38
+    },
+    {
+     "budget": 128,
+     "calls": 92386,
+     "proofs": 39
+    },
+    {
+     "budget": 192,
+     "calls": 137826,
+     "proofs": 42
+    },
+    {
+     "budget": 256,
+     "calls": 181065,
+     "proofs": 45
+    },
+    {
+     "budget": 384,
+     "calls": 263689,
+     "proofs": 46
+    },
+    {
+     "budget": 512,
+     "calls": 344432,
+     "proofs": 48
+    }
+   ],
+   "memory": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "proofs": 20
+    },
+    {
+     "budget": 2,
+     "calls": 1482,
+     "proofs": 23
+    },
+    {
+     "budget": 3,
+     "calls": 2210,
+     "proofs": 25
+    },
+    {
+     "budget": 4,
+     "calls": 2936,
+     "proofs": 26
+    },
+    {
+     "budget": 6,
+     "calls": 4385,
+     "proofs": 29
+    },
+    {
+     "budget": 8,
+     "calls": 5829,
+     "proofs": 30
+    },
+    {
+     "budget": 12,
+     "calls": 8711,
+     "proofs": 32
+    },
+    {
+     "budget": 16,
+     "calls": 11587,
+     "proofs": 32
+    },
+    {
+     "budget": 24,
+     "calls": 17330,
+     "proofs": 34
+    },
+    {
+     "budget": 32,
+     "calls": 23064,
+     "proofs": 35
+    },
+    {
+     "budget": 48,
+     "calls": 34496,
+     "proofs": 37
+    },
+    {
+     "budget": 64,
+     "calls": 45920,
+     "proofs": 37
+    },
+    {
+     "budget": 96,
+     "calls": 68715,
+     "proofs": 39
+    },
+    {
+     "budget": 128,
+     "calls": 91348,
+     "proofs": 47
+    },
+    {
+     "budget": 192,
+     "calls": 136373,
+     "proofs": 49
+    },
+    {
+     "budget": 256,
+     "calls": 179139,
+     "proofs": 54
+    },
+    {
+     "budget": 384,
+     "calls": 260697,
+     "proofs": 54
+    },
+    {
+     "budget": 512,
+     "calls": 340429,
+     "proofs": 56
+    }
+   ],
+   "memory_online": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "proofs": 21
+    },
+    {
+     "budget": 2,
+     "calls": 1481,
+     "proofs": 26
+    },
+    {
+     "budget": 3,
+     "calls": 2206,
+     "proofs": 28
+    },
+    {
+     "budget": 4,
+     "calls": 2929,
+     "proofs": 30
+    },
+    {
+     "budget": 6,
+     "calls": 4370,
+     "proofs": 33
+    },
+    {
+     "budget": 8,
+     "calls": 5806,
+     "proofs": 33
+    },
+    {
+     "budget": 12,
+     "calls": 8677,
+     "proofs": 34
+    },
+    {
+     "budget": 16,
+     "calls": 11542,
+     "proofs": 35
+    },
+    {
+     "budget": 24,
+     "calls": 17264,
+     "proofs": 36
+    },
+    {
+     "budget": 32,
+     "calls": 22982,
+     "proofs": 37
+    },
+    {
+     "budget": 48,
+     "calls": 34382,
+     "proofs": 39
+    },
+    {
+     "budget": 64,
+     "calls": 45774,
+     "proofs": 39
+    },
+    {
+     "budget": 96,
+     "calls": 68529,
+     "proofs": 40
+    },
+    {
+     "budget": 128,
+     "calls": 91112,
+     "proofs": 48
+    },
+    {
+     "budget": 192,
+     "calls": 136072,
+     "proofs": 50
+    },
+    {
+     "budget": 256,
+     "calls": 178707,
+     "proofs": 57
+    },
+    {
+     "budget": 384,
+     "calls": 259881,
+     "proofs": 57
+    },
+    {
+     "budget": 512,
+     "calls": 339271,
+     "proofs": 58
+    }
+   ],
+   "control": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "proofs": 22
+    },
+    {
+     "budget": 2,
+     "calls": 1480,
+     "proofs": 28
+    },
+    {
+     "budget": 3,
+     "calls": 2203,
+     "proofs": 30
+    },
+    {
+     "budget": 4,
+     "calls": 2924,
+     "proofs": 31
+    },
+    {
+     "budget": 6,
+     "calls": 4364,
+     "proofs": 32
+    },
+    {
+     "budget": 8,
+     "calls": 5802,
+     "proofs": 33
+    },
+    {
+     "budget": 12,
+     "calls": 8668,
+     "proofs": 37
+    },
+    {
+     "budget": 16,
+     "calls": 11519,
+     "proofs": 39
+    },
+    {
+     "budget": 24,
+     "calls": 17215,
+     "proofs": 39
+    },
+    {
+     "budget": 32,
+     "calls": 22911,
+     "proofs": 39
+    },
+    {
+     "budget": 48,
+     "calls": 34290,
+     "proofs": 40
+    },
+    {
+     "budget": 64,
+     "calls": 45666,
+     "proofs": 40
+    },
+    {
+     "budget": 96,
+     "calls": 68397,
+     "proofs": 41
+    },
+    {
+     "budget": 128,
+     "calls": 90945,
+     "proofs": 49
+    },
+    {
+     "budget": 192,
+     "calls": 135804,
+     "proofs": 51
+    },
+    {
+     "budget": 256,
+     "calls": 178401,
+     "proofs": 57
+    },
+    {
+     "budget": 384,
+     "calls": 259363,
+     "proofs": 59
+    },
+    {
+     "budget": 512,
+     "calls": 338599,
+     "proofs": 60
+    }
+   ]
+  }
+ },
+ "hazard": {
+  "explore": {
+   "uniform": [
+    {
+     "after_calls": 0,
+     "alive": 1141,
+     "proved_later": 115,
+     "p_later": 0.10078878177037687
+    },
+    {
+     "after_calls": 1,
+     "alive": 1137,
+     "proved_later": 111,
+     "p_later": 0.09762532981530343
+    },
+    {
+     "after_calls": 2,
+     "alive": 1135,
+     "proved_later": 109,
+     "p_later": 0.0960352422907489
+    },
+    {
+     "after_calls": 4,
+     "alive": 1130,
+     "proved_later": 104,
+     "p_later": 0.0920353982300885
+    },
+    {
+     "after_calls": 8,
+     "alive": 1121,
+     "proved_later": 95,
+     "p_later": 0.0847457627118644
+    },
+    {
+     "after_calls": 16,
+     "alive": 1115,
+     "proved_later": 89,
+     "p_later": 0.07982062780269059
+    },
+    {
+     "after_calls": 32,
+     "alive": 1094,
+     "proved_later": 68,
+     "p_later": 0.062157221206581355
+    },
+    {
+     "after_calls": 64,
+     "alive": 1077,
+     "proved_later": 51,
+     "p_later": 0.04735376044568245
+    },
+    {
+     "after_calls": 128,
+     "alive": 1051,
+     "proved_later": 25,
+     "p_later": 0.023786869647954328
+    },
+    {
+     "after_calls": 256,
+     "alive": 1021,
+     "proved_later": 15,
+     "p_later": 0.014691478942213516
+    }
+   ],
+   "memory": [
+    {
+     "after_calls": 0,
+     "alive": 1141,
+     "proved_later": 131,
+     "p_later": 0.11481156879929887
+    },
+    {
+     "after_calls": 1,
+     "alive": 1095,
+     "proved_later": 85,
+     "p_later": 0.0776255707762557
+    },
+    {
+     "after_calls": 2,
+     "alive": 1072,
+     "proved_later": 62,
+     "p_later": 0.05783582089552239
+    },
+    {
+     "after_calls": 4,
+     "alive": 1065,
+     "proved_later": 55,
+     "p_later": 0.051643192488262914
+    },
+    {
+     "after_calls": 8,
+     "alive": 1058,
+     "proved_later": 48,
+     "p_later": 0.045368620037807186
+    },
+    {
+     "after_calls": 16,
+     "alive": 1056,
+     "proved_later": 46,
+     "p_later": 0.043560606060606064
+    },
+    {
+     "after_calls": 32,
+     "alive": 1053,
+     "proved_later": 43,
+     "p_later": 0.04083570750237417
+    },
+    {
+     "after_calls": 64,
+     "alive": 1053,
+     "proved_later": 43,
+     "p_later": 0.04083570750237417
+    },
+    {
+     "after_calls": 128,
+     "alive": 1030,
+     "proved_later": 20,
+     "p_later": 0.019417475728155338
+    },
+    {
+     "after_calls": 256,
+     "alive": 1001,
+     "proved_later": 11,
+     "p_later": 0.01098901098901099
+    }
+   ],
+   "memory_online": [
+    {
+     "after_calls": 0,
+     "alive": 1141,
+     "proved_later": 134,
+     "p_later": 0.11744084136722173
+    },
+    {
+     "after_calls": 1,
+     "alive": 1081,
+     "proved_later": 74,
+     "p_later": 0.06845513413506013
+    },
+    {
+     "after_calls": 2,
+     "alive": 1067,
+     "proved_later": 60,
+     "p_later": 0.056232427366447985
+    },
+    {
+     "after_calls": 4,
+     "alive": 1062,
+     "proved_later": 55,
+     "p_later": 0.051789077212806026
+    },
+    {
+     "after_calls": 8,
+     "alive": 1054,
+     "proved_later": 47,
+     "p_later": 0.04459203036053131
+    },
+    {
+     "after_calls": 16,
+     "alive": 1050,
+     "proved_later": 43,
+     "p_later": 0.040952380952380955
+    },
+    {
+     "after_calls": 32,
+     "alive": 1048,
+     "proved_later": 41,
+     "p_later": 0.039122137404580155
+    },
+    {
+     "after_calls": 64,
+     "alive": 1048,
+     "proved_later": 41,
+     "p_later": 0.039122137404580155
+    },
+    {
+     "after_calls": 128,
+     "alive": 1026,
+     "proved_later": 19,
+     "p_later": 0.018518518518518517
+    },
+    {
+     "after_calls": 256,
+     "alive": 997,
+     "proved_later": 10,
+     "p_later": 0.010030090270812437
+    }
+   ],
+   "control": [
+    {
+     "after_calls": 0,
+     "alive": 1141,
+     "proved_later": 135,
+     "p_later": 0.11831726555652936
+    },
+    {
+     "after_calls": 1,
+     "alive": 1092,
+     "proved_later": 86,
+     "p_later": 0.07875457875457875
+    },
+    {
+     "after_calls": 2,
+     "alive": 1079,
+     "proved_later": 73,
+     "p_later": 0.06765523632993513
+    },
+    {
+     "after_calls": 4,
+     "alive": 1072,
+     "proved_later": 66,
+     "p_later": 0.061567164179104475
+    },
+    {
+     "after_calls": 8,
+     "alive": 1066,
+     "proved_later": 60,
+     "p_later": 0.05628517823639775
+    },
+    {
+     "after_calls": 16,
+     "alive": 1063,
+     "proved_later": 57,
+     "p_later": 0.053621825023518345
+    },
+    {
+     "after_calls": 32,
+     "alive": 1061,
+     "proved_later": 55,
+     "p_later": 0.051837888784165884
+    },
+    {
+     "after_calls": 64,
+     "alive": 1061,
+     "proved_later": 55,
+     "p_later": 0.051837888784165884
+    },
+    {
+     "after_calls": 128,
+     "alive": 1035,
+     "proved_later": 29,
+     "p_later": 0.028019323671497585
+    },
+    {
+     "after_calls": 256,
+     "alive": 998,
+     "proved_later": 12,
+     "p_later": 0.012024048096192385
+    }
+   ]
+  },
+  "confirm": {
+   "uniform": [
+    {
+     "after_calls": 0,
+     "alive": 751,
+     "proved_later": 48,
+     "p_later": 0.06391478029294274
+    },
+    {
+     "after_calls": 1,
+     "alive": 750,
+     "proved_later": 47,
+     "p_later": 0.06266666666666666
+    },
+    {
+     "after_calls": 2,
+     "alive": 749,
+     "proved_later": 46,
+     "p_later": 0.06141522029372497
+    },
+    {
+     "after_calls": 4,
+     "alive": 747,
+     "proved_later": 44,
+     "p_later": 0.058902275769745646
+    },
+    {
+     "after_calls": 8,
+     "alive": 742,
+     "proved_later": 39,
+     "p_later": 0.05256064690026954
+    },
+    {
+     "after_calls": 16,
+     "alive": 735,
+     "proved_later": 32,
+     "p_later": 0.04353741496598639
+    },
+    {
+     "after_calls": 32,
+     "alive": 729,
+     "proved_later": 26,
+     "p_later": 0.03566529492455418
+    },
+    {
+     "after_calls": 64,
+     "alive": 718,
+     "proved_later": 15,
+     "p_later": 0.020891364902506964
+    },
+    {
+     "after_calls": 128,
+     "alive": 712,
+     "proved_later": 9,
+     "p_later": 0.012640449438202247
+    },
+    {
+     "after_calls": 256,
+     "alive": 672,
+     "proved_later": 3,
+     "p_later": 0.004464285714285714
+    }
+   ],
+   "memory": [
+    {
+     "after_calls": 0,
+     "alive": 751,
+     "proved_later": 56,
+     "p_later": 0.07456724367509987
+    },
+    {
+     "after_calls": 1,
+     "alive": 731,
+     "proved_later": 36,
+     "p_later": 0.049247606019151846
+    },
+    {
+     "after_calls": 2,
+     "alive": 728,
+     "proved_later": 33,
+     "p_later": 0.04532967032967033
+    },
+    {
+     "after_calls": 4,
+     "alive": 725,
+     "proved_later": 30,
+     "p_later": 0.041379310344827586
+    },
+    {
+     "after_calls": 8,
+     "alive": 721,
+     "proved_later": 26,
+     "p_later": 0.036061026352288486
+    },
+    {
+     "after_calls": 16,
+     "alive": 719,
+     "proved_later": 24,
+     "p_later": 0.03337969401947149
+    },
+    {
+     "after_calls": 32,
+     "alive": 716,
+     "proved_later": 21,
+     "p_later": 0.029329608938547486
+    },
+    {
+     "after_calls": 64,
+     "alive": 714,
+     "proved_later": 19,
+     "p_later": 0.02661064425770308
+    },
+    {
+     "after_calls": 128,
+     "alive": 704,
+     "proved_later": 9,
+     "p_later": 0.01278409090909091
+    },
+    {
+     "after_calls": 256,
+     "alive": 663,
+     "proved_later": 2,
+     "p_later": 0.0030165912518853697
+    }
+   ],
+   "memory_online": [
+    {
+     "after_calls": 0,
+     "alive": 751,
+     "proved_later": 58,
+     "p_later": 0.07723035952063914
+    },
+    {
+     "after_calls": 1,
+     "alive": 730,
+     "proved_later": 37,
+     "p_later": 0.050684931506849315
+    },
+    {
+     "after_calls": 2,
+     "alive": 725,
+     "proved_later": 32,
+     "p_later": 0.044137931034482755
+    },
+    {
+     "after_calls": 4,
+     "alive": 721,
+     "proved_later": 28,
+     "p_later": 0.038834951456310676
+    },
+    {
+     "after_calls": 8,
+     "alive": 718,
+     "proved_later": 25,
+     "p_later": 0.034818941504178275
+    },
+    {
+     "after_calls": 16,
+     "alive": 716,
+     "proved_later": 23,
+     "p_later": 0.03212290502793296
+    },
+    {
+     "after_calls": 32,
+     "alive": 714,
+     "proved_later": 21,
+     "p_later": 0.029411764705882353
+    },
+    {
+     "after_calls": 64,
+     "alive": 712,
+     "proved_later": 19,
+     "p_later": 0.026685393258426966
+    },
+    {
+     "after_calls": 128,
+     "alive": 703,
+     "proved_later": 10,
+     "p_later": 0.01422475106685633
+    },
+    {
+     "after_calls": 256,
+     "alive": 660,
+     "proved_later": 1,
+     "p_later": 0.0015151515151515152
+    }
+   ],
+   "control": [
+    {
+     "after_calls": 0,
+     "alive": 751,
+     "proved_later": 60,
+     "p_later": 0.07989347536617843
+    },
+    {
+     "after_calls": 1,
+     "alive": 729,
+     "proved_later": 38,
+     "p_later": 0.05212620027434842
+    },
+    {
+     "after_calls": 2,
+     "alive": 723,
+     "proved_later": 32,
+     "p_later": 0.04426002766251729
+    },
+    {
+     "after_calls": 4,
+     "alive": 720,
+     "proved_later": 29,
+     "p_later": 0.04027777777777778
+    },
+    {
+     "after_calls": 8,
+     "alive": 718,
+     "proved_later": 27,
+     "p_later": 0.037604456824512536
+    },
+    {
+     "after_calls": 16,
+     "alive": 712,
+     "proved_later": 21,
+     "p_later": 0.02949438202247191
+    },
+    {
+     "after_calls": 32,
+     "alive": 712,
+     "proved_later": 21,
+     "p_later": 0.02949438202247191
+    },
+    {
+     "after_calls": 64,
+     "alive": 711,
+     "proved_later": 20,
+     "p_later": 0.02812939521800281
+    },
+    {
+     "after_calls": 128,
+     "alive": 702,
+     "proved_later": 11,
+     "p_later": 0.01566951566951567
+    },
+    {
+     "after_calls": 256,
+     "alive": 660,
+     "proved_later": 3,
+     "p_later": 0.004545454545454545
+    }
+   ]
+  }
+ },
+ "forecaster": {
+  "memory": {
+   "C": 0.1,
+   "cv_logloss": 0.06231686015422336,
+   "auc_proved_512": 0.7061664953751285,
+   "rule": [
+    {
+     "calls": 321645,
+     "proofs": 56,
+     "lambda": 1e-05
+    },
+    {
+     "calls": 313581,
+     "proofs": 56,
+     "lambda": 1.2115276586285876e-05
+    },
+    {
+     "calls": 301012,
+     "proofs": 56,
+     "lambda": 1.4677992676220705e-05
+    },
+    {
+     "calls": 285314,
+     "proofs": 56,
+     "lambda": 1.778279410038923e-05
+    },
+    {
+     "calls": 268092,
+     "proofs": 56,
+     "lambda": 2.1544346900318823e-05
+    },
+    {
+     "calls": 251366,
+     "proofs": 55,
+     "lambda": 2.6101572156825386e-05
+    },
+    {
+     "calls": 230079,
+     "proofs": 55,
+     "lambda": 3.1622776601683795e-05
+    },
+    {
+     "calls": 205854,
+     "proofs": 54,
+     "lambda": 3.831186849557285e-05
+    },
+    {
+     "calls": 182455,
+     "proofs": 54,
+     "lambda": 4.641588833612782e-05
+    },
+    {
+     "calls": 152614,
+     "proofs": 54,
+     "lambda": 5.623413251903491e-05
+    },
+    {
+     "calls": 133903,
+     "proofs": 54,
+     "lambda": 6.812920690579608e-05
+    },
+    {
+     "calls": 113377,
+     "proofs": 52,
+     "lambda": 8.25404185268019e-05
+    },
+    {
+     "calls": 90827,
+     "proofs": 50,
+     "lambda": 0.0001
+    },
+    {
+     "calls": 77442,
+     "proofs": 47,
+     "lambda": 0.00012115276586285876
+    },
+    {
+     "calls": 66208,
+     "proofs": 45,
+     "lambda": 0.0001467799267622069
+    },
+    {
+     "calls": 55804,
+     "proofs": 45,
+     "lambda": 0.00017782794100389227
+    },
+    {
+     "calls": 46626,
+     "proofs": 43,
+     "lambda": 0.00021544346900318823
+    },
+    {
+     "calls": 37439,
+     "proofs": 41,
+     "lambda": 0.0002610157215682536
+    },
+    {
+     "calls": 26177,
+     "proofs": 40,
+     "lambda": 0.00031622776601683794
+    },
+    {
+     "calls": 21521,
+     "proofs": 40,
+     "lambda": 0.00038311868495572853
+    },
+    {
+     "calls": 16768,
+     "proofs": 38,
+     "lambda": 0.00046415888336127773
+    },
+    {
+     "calls": 12747,
+     "proofs": 36,
+     "lambda": 0.0005623413251903491
+    },
+    {
+     "calls": 10228,
+     "proofs": 35,
+     "lambda": 0.0006812920690579609
+    },
+    {
+     "calls": 8095,
+     "proofs": 34,
+     "lambda": 0.0008254041852680181
+    },
+    {
+     "calls": 6391,
+     "proofs": 32,
+     "lambda": 0.001
+    },
+    {
+     "calls": 5484,
+     "proofs": 31,
+     "lambda": 0.0012115276586285877
+    },
+    {
+     "calls": 4673,
+     "proofs": 29,
+     "lambda": 0.0014677992676220691
+    },
+    {
+     "calls": 4045,
+     "proofs": 29,
+     "lambda": 0.0017782794100389228
+    },
+    {
+     "calls": 3489,
+     "proofs": 29,
+     "lambda": 0.002154434690031882
+    },
+    {
+     "calls": 2992,
+     "proofs": 28,
+     "lambda": 0.0026101572156825357
+    },
+    {
+     "calls": 2530,
+     "proofs": 27,
+     "lambda": 0.0031622776601683794
+    },
+    {
+     "calls": 2227,
+     "proofs": 27,
+     "lambda": 0.003831186849557285
+    },
+    {
+     "calls": 1911,
+     "proofs": 27,
+     "lambda": 0.004641588833612777
+    },
+    {
+     "calls": 1608,
+     "proofs": 26,
+     "lambda": 0.005623413251903491
+    },
+    {
+     "calls": 1420,
+     "proofs": 24,
+     "lambda": 0.006812920690579608
+    },
+    {
+     "calls": 1223,
+     "proofs": 21,
+     "lambda": 0.008254041852680182
+    },
+    {
+     "calls": 1082,
+     "proofs": 21,
+     "lambda": 0.01
+    },
+    {
+     "calls": 935,
+     "proofs": 20,
+     "lambda": 0.012115276586285877
+    },
+    {
+     "calls": 790,
+     "proofs": 20,
+     "lambda": 0.01467799267622069
+    },
+    {
+     "calls": 648,
+     "proofs": 19,
+     "lambda": 0.01778279410038923
+    },
+    {
+     "calls": 491,
+     "proofs": 15,
+     "lambda": 0.021544346900318822
+    },
+    {
+     "calls": 381,
+     "proofs": 12,
+     "lambda": 0.026101572156825358
+    },
+    {
+     "calls": 262,
+     "proofs": 10,
+     "lambda": 0.03162277660168379
+    },
+    {
+     "calls": 151,
+     "proofs": 7,
+     "lambda": 0.03831186849557285
+    },
+    {
+     "calls": 98,
+     "proofs": 5,
+     "lambda": 0.046415888336127774
+    },
+    {
+     "calls": 50,
+     "proofs": 4,
+     "lambda": 0.05623413251903491
+    },
+    {
+     "calls": 29,
+     "proofs": 4,
+     "lambda": 0.06812920690579609
+    },
+    {
+     "calls": 18,
+     "proofs": 4,
+     "lambda": 0.08254041852680181
+    },
+    {
+     "calls": 5,
+     "proofs": 1,
+     "lambda": 0.1
+    },
+    {
+     "calls": 1,
+     "proofs": 0,
+     "lambda": 0.12115276586285877
+    },
+    {
+     "calls": 1,
+     "proofs": 0,
+     "lambda": 0.14677992676220675
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1778279410038923
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.21544346900318823
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.2610157215682533
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.31622776601683794
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.3831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.46415888336127725
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.5623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.6812920690579608
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.8254041852680173
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 1.0
+    }
+   ],
+   "rule_bins_only": [
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 1e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 1.2115276586285876e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 1.4677992676220705e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 1.778279410038923e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 2.1544346900318823e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 2.6101572156825386e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 3.1622776601683795e-05
+    },
+    {
+     "calls": 340429,
+     "proofs": 56,
+     "lambda": 3.831186849557285e-05
+    },
+    {
+     "calls": 179139,
+     "proofs": 54,
+     "lambda": 4.641588833612782e-05
+    },
+    {
+     "calls": 179139,
+     "proofs": 54,
+     "lambda": 5.623413251903491e-05
+    },
+    {
+     "calls": 179139,
+     "proofs": 54,
+     "lambda": 6.812920690579608e-05
+    },
+    {
+     "calls": 91348,
+     "proofs": 47,
+     "lambda": 8.25404185268019e-05
+    },
+    {
+     "calls": 91348,
+     "proofs": 47,
+     "lambda": 0.0001
+    },
+    {
+     "calls": 91348,
+     "proofs": 47,
+     "lambda": 0.00012115276586285876
+    },
+    {
+     "calls": 91348,
+     "proofs": 47,
+     "lambda": 0.0001467799267622069
+    },
+    {
+     "calls": 91348,
+     "proofs": 47,
+     "lambda": 0.00017782794100389227
+    },
+    {
+     "calls": 91348,
+     "proofs": 47,
+     "lambda": 0.00021544346900318823
+    },
+    {
+     "calls": 23064,
+     "proofs": 35,
+     "lambda": 0.0002610157215682536
+    },
+    {
+     "calls": 23064,
+     "proofs": 35,
+     "lambda": 0.00031622776601683794
+    },
+    {
+     "calls": 23064,
+     "proofs": 35,
+     "lambda": 0.00038311868495572853
+    },
+    {
+     "calls": 11587,
+     "proofs": 32,
+     "lambda": 0.00046415888336127773
+    },
+    {
+     "calls": 11587,
+     "proofs": 32,
+     "lambda": 0.0005623413251903491
+    },
+    {
+     "calls": 11587,
+     "proofs": 32,
+     "lambda": 0.0006812920690579609
+    },
+    {
+     "calls": 5829,
+     "proofs": 30,
+     "lambda": 0.0008254041852680181
+    },
+    {
+     "calls": 5829,
+     "proofs": 30,
+     "lambda": 0.001
+    },
+    {
+     "calls": 5829,
+     "proofs": 30,
+     "lambda": 0.0012115276586285877
+    },
+    {
+     "calls": 5829,
+     "proofs": 30,
+     "lambda": 0.0014677992676220691
+    },
+    {
+     "calls": 5829,
+     "proofs": 30,
+     "lambda": 0.0017782794100389228
+    },
+    {
+     "calls": 5829,
+     "proofs": 30,
+     "lambda": 0.002154434690031882
+    },
+    {
+     "calls": 2936,
+     "proofs": 26,
+     "lambda": 0.0026101572156825357
+    },
+    {
+     "calls": 2936,
+     "proofs": 26,
+     "lambda": 0.0031622776601683794
+    },
+    {
+     "calls": 2936,
+     "proofs": 26,
+     "lambda": 0.003831186849557285
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.004641588833612777
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.005623413251903491
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.006812920690579608
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.008254041852680182
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.01
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.012115276586285877
+    },
+    {
+     "calls": 1482,
+     "proofs": 23,
+     "lambda": 0.01467799267622069
+    },
+    {
+     "calls": 751,
+     "proofs": 20,
+     "lambda": 0.01778279410038923
+    },
+    {
+     "calls": 751,
+     "proofs": 20,
+     "lambda": 0.021544346900318822
+    },
+    {
+     "calls": 751,
+     "proofs": 20,
+     "lambda": 0.026101572156825358
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.03162277660168379
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.03831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.046415888336127774
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.05623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.06812920690579609
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.08254041852680181
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.12115276586285877
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.14677992676220675
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1778279410038923
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.21544346900318823
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.2610157215682533
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.31622776601683794
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.3831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.46415888336127725
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.5623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.6812920690579608
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.8254041852680173
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 1.0
+    }
+   ],
+   "fixed": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "proofs": 20
+    },
+    {
+     "budget": 2,
+     "calls": 1482,
+     "proofs": 23
+    },
+    {
+     "budget": 3,
+     "calls": 2210,
+     "proofs": 25
+    },
+    {
+     "budget": 4,
+     "calls": 2936,
+     "proofs": 26
+    },
+    {
+     "budget": 6,
+     "calls": 4385,
+     "proofs": 29
+    },
+    {
+     "budget": 8,
+     "calls": 5829,
+     "proofs": 30
+    },
+    {
+     "budget": 12,
+     "calls": 8711,
+     "proofs": 32
+    },
+    {
+     "budget": 16,
+     "calls": 11587,
+     "proofs": 32
+    },
+    {
+     "budget": 24,
+     "calls": 17330,
+     "proofs": 34
+    },
+    {
+     "budget": 32,
+     "calls": 23064,
+     "proofs": 35
+    },
+    {
+     "budget": 48,
+     "calls": 34496,
+     "proofs": 37
+    },
+    {
+     "budget": 64,
+     "calls": 45920,
+     "proofs": 37
+    },
+    {
+     "budget": 96,
+     "calls": 68715,
+     "proofs": 39
+    },
+    {
+     "budget": 128,
+     "calls": 91348,
+     "proofs": 47
+    },
+    {
+     "budget": 192,
+     "calls": 136373,
+     "proofs": 49
+    },
+    {
+     "budget": 256,
+     "calls": 179139,
+     "proofs": 54
+    },
+    {
+     "budget": 384,
+     "calls": 260697,
+     "proofs": 54
+    },
+    {
+     "budget": 512,
+     "calls": 340429,
+     "proofs": 56
+    }
+   ],
+   "matched": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "fixed_proofs": 20,
+     "rule_proofs_at_same_calls": 19.7,
+     "rule_calls_for_same_proofs": 790.0
+    },
+    {
+     "budget": 2,
+     "calls": 1482,
+     "fixed_proofs": 23,
+     "rule_proofs_at_same_calls": 24.7,
+     "rule_calls_for_same_proofs": 1354.0
+    },
+    {
+     "budget": 3,
+     "calls": 2210,
+     "fixed_proofs": 25,
+     "rule_proofs_at_same_calls": 27.0,
+     "rule_calls_for_same_proofs": 1514.0
+    },
+    {
+     "budget": 4,
+     "calls": 2936,
+     "fixed_proofs": 26,
+     "rule_proofs_at_same_calls": 27.9,
+     "rule_calls_for_same_proofs": 1608.0
+    },
+    {
+     "budget": 6,
+     "calls": 4385,
+     "fixed_proofs": 29,
+     "rule_proofs_at_same_calls": 29.0,
+     "rule_calls_for_same_proofs": 3489.0
+    },
+    {
+     "budget": 8,
+     "calls": 5829,
+     "fixed_proofs": 30,
+     "rule_proofs_at_same_calls": 31.4,
+     "rule_calls_for_same_proofs": 5078.0
+    },
+    {
+     "budget": 12,
+     "calls": 8711,
+     "fixed_proofs": 32,
+     "rule_proofs_at_same_calls": 34.3,
+     "rule_calls_for_same_proofs": 6391.0
+    },
+    {
+     "budget": 16,
+     "calls": 11587,
+     "fixed_proofs": 32,
+     "rule_proofs_at_same_calls": 35.5,
+     "rule_calls_for_same_proofs": 6391.0
+    },
+    {
+     "budget": 24,
+     "calls": 17330,
+     "fixed_proofs": 34,
+     "rule_proofs_at_same_calls": 38.2,
+     "rule_calls_for_same_proofs": 8095.0
+    },
+    {
+     "budget": 32,
+     "calls": 23064,
+     "fixed_proofs": 35,
+     "rule_proofs_at_same_calls": 40.0,
+     "rule_calls_for_same_proofs": 10228.0
+    },
+    {
+     "budget": 48,
+     "calls": 34496,
+     "fixed_proofs": 37,
+     "rule_proofs_at_same_calls": 40.7,
+     "rule_calls_for_same_proofs": 14758.0
+    },
+    {
+     "budget": 64,
+     "calls": 45920,
+     "fixed_proofs": 37,
+     "rule_proofs_at_same_calls": 42.8,
+     "rule_calls_for_same_proofs": 14758.0
+    },
+    {
+     "budget": 96,
+     "calls": 68715,
+     "fixed_proofs": 39,
+     "rule_proofs_at_same_calls": 45.4,
+     "rule_calls_for_same_proofs": 19144.0
+    },
+    {
+     "budget": 128,
+     "calls": 91348,
+     "fixed_proofs": 47,
+     "rule_proofs_at_same_calls": 50.0,
+     "rule_calls_for_same_proofs": 77442.0
+    },
+    {
+     "budget": 192,
+     "calls": 136373,
+     "fixed_proofs": 49,
+     "rule_proofs_at_same_calls": 54.0,
+     "rule_calls_for_same_proofs": 86365.0
+    },
+    {
+     "budget": 256,
+     "calls": 179139,
+     "fixed_proofs": 54,
+     "rule_proofs_at_same_calls": 54.0,
+     "rule_calls_for_same_proofs": 133903.0
+    },
+    {
+     "budget": 384,
+     "calls": 260697,
+     "fixed_proofs": 54,
+     "rule_proofs_at_same_calls": 55.6,
+     "rule_calls_for_same_proofs": 133903.0
+    },
+    {
+     "budget": 512,
+     "calls": 340429,
+     "fixed_proofs": 56,
+     "rule_proofs_at_same_calls": 56,
+     "rule_calls_for_same_proofs": 268092.0
+    }
+   ],
+   "oracle_calls": 3551
+  },
+  "uniform": {
+   "C": 0.1,
+   "cv_logloss": 0.055970441340719844,
+   "auc_proved_512": 0.69591631104789,
+   "rule": [
+    {
+     "calls": 330096,
+     "proofs": 48,
+     "lambda": 1e-05
+    },
+    {
+     "calls": 320880,
+     "proofs": 48,
+     "lambda": 1.2115276586285876e-05
+    },
+    {
+     "calls": 312112,
+     "proofs": 48,
+     "lambda": 1.4677992676220705e-05
+    },
+    {
+     "calls": 297642,
+     "proofs": 48,
+     "lambda": 1.778279410038923e-05
+    },
+    {
+     "calls": 282735,
+     "proofs": 48,
+     "lambda": 2.1544346900318823e-05
+    },
+    {
+     "calls": 264095,
+     "proofs": 47,
+     "lambda": 2.6101572156825386e-05
+    },
+    {
+     "calls": 243550,
+     "proofs": 47,
+     "lambda": 3.1622776601683795e-05
+    },
+    {
+     "calls": 224504,
+     "proofs": 46,
+     "lambda": 3.831186849557285e-05
+    },
+    {
+     "calls": 199862,
+     "proofs": 44,
+     "lambda": 4.641588833612782e-05
+    },
+    {
+     "calls": 172808,
+     "proofs": 43,
+     "lambda": 5.623413251903491e-05
+    },
+    {
+     "calls": 145621,
+     "proofs": 43,
+     "lambda": 6.812920690579608e-05
+    },
+    {
+     "calls": 123069,
+     "proofs": 42,
+     "lambda": 8.25404185268019e-05
+    },
+    {
+     "calls": 102080,
+     "proofs": 42,
+     "lambda": 0.0001
+    },
+    {
+     "calls": 89513,
+     "proofs": 41,
+     "lambda": 0.00012115276586285876
+    },
+    {
+     "calls": 76526,
+     "proofs": 40,
+     "lambda": 0.0001467799267622069
+    },
+    {
+     "calls": 67566,
+     "proofs": 39,
+     "lambda": 0.00017782794100389227
+    },
+    {
+     "calls": 59753,
+     "proofs": 38,
+     "lambda": 0.00021544346900318823
+    },
+    {
+     "calls": 51631,
+     "proofs": 37,
+     "lambda": 0.0002610157215682536
+    },
+    {
+     "calls": 43224,
+     "proofs": 34,
+     "lambda": 0.00031622776601683794
+    },
+    {
+     "calls": 34177,
+     "proofs": 31,
+     "lambda": 0.00038311868495572853
+    },
+    {
+     "calls": 26999,
+     "proofs": 29,
+     "lambda": 0.00046415888336127773
+    },
+    {
+     "calls": 21067,
+     "proofs": 23,
+     "lambda": 0.0005623413251903491
+    },
+    {
+     "calls": 17267,
+     "proofs": 21,
+     "lambda": 0.0006812920690579609
+    },
+    {
+     "calls": 13632,
+     "proofs": 20,
+     "lambda": 0.0008254041852680181
+    },
+    {
+     "calls": 10624,
+     "proofs": 19,
+     "lambda": 0.001
+    },
+    {
+     "calls": 7662,
+     "proofs": 17,
+     "lambda": 0.0012115276586285877
+    },
+    {
+     "calls": 5849,
+     "proofs": 17,
+     "lambda": 0.0014677992676220691
+    },
+    {
+     "calls": 4499,
+     "proofs": 10,
+     "lambda": 0.0017782794100389228
+    },
+    {
+     "calls": 3649,
+     "proofs": 9,
+     "lambda": 0.002154434690031882
+    },
+    {
+     "calls": 2849,
+     "proofs": 6,
+     "lambda": 0.0026101572156825357
+    },
+    {
+     "calls": 2081,
+     "proofs": 6,
+     "lambda": 0.0031622776601683794
+    },
+    {
+     "calls": 1466,
+     "proofs": 5,
+     "lambda": 0.003831186849557285
+    },
+    {
+     "calls": 1096,
+     "proofs": 2,
+     "lambda": 0.004641588833612777
+    },
+    {
+     "calls": 806,
+     "proofs": 2,
+     "lambda": 0.005623413251903491
+    },
+    {
+     "calls": 538,
+     "proofs": 1,
+     "lambda": 0.006812920690579608
+    },
+    {
+     "calls": 323,
+     "proofs": 0,
+     "lambda": 0.008254041852680182
+    },
+    {
+     "calls": 176,
+     "proofs": 0,
+     "lambda": 0.01
+    },
+    {
+     "calls": 91,
+     "proofs": 0,
+     "lambda": 0.012115276586285877
+    },
+    {
+     "calls": 53,
+     "proofs": 0,
+     "lambda": 0.01467799267622069
+    },
+    {
+     "calls": 31,
+     "proofs": 0,
+     "lambda": 0.01778279410038923
+    },
+    {
+     "calls": 14,
+     "proofs": 0,
+     "lambda": 0.021544346900318822
+    },
+    {
+     "calls": 1,
+     "proofs": 0,
+     "lambda": 0.026101572156825358
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.03162277660168379
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.03831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.046415888336127774
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.05623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.06812920690579609
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.08254041852680181
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.12115276586285877
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.14677992676220675
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1778279410038923
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.21544346900318823
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.2610157215682533
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.31622776601683794
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.3831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.46415888336127725
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.5623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.6812920690579608
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.8254041852680173
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 1.0
+    }
+   ],
+   "rule_bins_only": [
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 1e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 1.2115276586285876e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 1.4677992676220705e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 1.778279410038923e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 2.1544346900318823e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 2.6101572156825386e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 3.1622776601683795e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 3.831186849557285e-05
+    },
+    {
+     "calls": 344432,
+     "proofs": 48,
+     "lambda": 4.641588833612782e-05
+    },
+    {
+     "calls": 181065,
+     "proofs": 45,
+     "lambda": 5.623413251903491e-05
+    },
+    {
+     "calls": 181065,
+     "proofs": 45,
+     "lambda": 6.812920690579608e-05
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 8.25404185268019e-05
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 0.0001
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 0.00012115276586285876
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 0.0001467799267622069
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 0.00017782794100389227
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 0.00021544346900318823
+    },
+    {
+     "calls": 92386,
+     "proofs": 39,
+     "lambda": 0.0002610157215682536
+    },
+    {
+     "calls": 46721,
+     "proofs": 33,
+     "lambda": 0.00031622776601683794
+    },
+    {
+     "calls": 46721,
+     "proofs": 33,
+     "lambda": 0.00038311868495572853
+    },
+    {
+     "calls": 23601,
+     "proofs": 22,
+     "lambda": 0.00046415888336127773
+    },
+    {
+     "calls": 23601,
+     "proofs": 22,
+     "lambda": 0.0005623413251903491
+    },
+    {
+     "calls": 23601,
+     "proofs": 22,
+     "lambda": 0.0006812920690579609
+    },
+    {
+     "calls": 23601,
+     "proofs": 22,
+     "lambda": 0.0008254041852680181
+    },
+    {
+     "calls": 5976,
+     "proofs": 9,
+     "lambda": 0.001
+    },
+    {
+     "calls": 5976,
+     "proofs": 9,
+     "lambda": 0.0012115276586285877
+    },
+    {
+     "calls": 5976,
+     "proofs": 9,
+     "lambda": 0.0014677992676220691
+    },
+    {
+     "calls": 5976,
+     "proofs": 9,
+     "lambda": 0.0017782794100389228
+    },
+    {
+     "calls": 5976,
+     "proofs": 9,
+     "lambda": 0.002154434690031882
+    },
+    {
+     "calls": 2997,
+     "proofs": 4,
+     "lambda": 0.0026101572156825357
+    },
+    {
+     "calls": 2997,
+     "proofs": 4,
+     "lambda": 0.0031622776601683794
+    },
+    {
+     "calls": 1501,
+     "proofs": 2,
+     "lambda": 0.003831186849557285
+    },
+    {
+     "calls": 1501,
+     "proofs": 2,
+     "lambda": 0.004641588833612777
+    },
+    {
+     "calls": 1501,
+     "proofs": 2,
+     "lambda": 0.005623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.006812920690579608
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.008254041852680182
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.01
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.012115276586285877
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.01467799267622069
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.01778279410038923
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.021544346900318822
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.026101572156825358
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.03162277660168379
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.03831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.046415888336127774
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.05623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.06812920690579609
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.08254041852680181
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.12115276586285877
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.14677992676220675
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.1778279410038923
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.21544346900318823
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.2610157215682533
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.31622776601683794
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.3831186849557285
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.46415888336127725
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.5623413251903491
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.6812920690579608
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 0.8254041852680173
+    },
+    {
+     "calls": 0,
+     "proofs": 0,
+     "lambda": 1.0
+    }
+   ],
+   "fixed": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "proofs": 1
+    },
+    {
+     "budget": 2,
+     "calls": 1501,
+     "proofs": 2
+    },
+    {
+     "budget": 3,
+     "calls": 2250,
+     "proofs": 4
+    },
+    {
+     "budget": 4,
+     "calls": 2997,
+     "proofs": 4
+    },
+    {
+     "budget": 6,
+     "calls": 4490,
+     "proofs": 7
+    },
+    {
+     "budget": 8,
+     "calls": 5976,
+     "proofs": 9
+    },
+    {
+     "budget": 12,
+     "calls": 8938,
+     "proofs": 13
+    },
+    {
+     "budget": 16,
+     "calls": 11884,
+     "proofs": 16
+    },
+    {
+     "budget": 24,
+     "calls": 17752,
+     "proofs": 19
+    },
+    {
+     "budget": 32,
+     "calls": 23601,
+     "proofs": 22
+    },
+    {
+     "budget": 48,
+     "calls": 35194,
+     "proofs": 29
+    },
+    {
+     "budget": 64,
+     "calls": 46721,
+     "proofs": 33
+    },
+    {
+     "budget": 96,
+     "calls": 69595,
+     "proofs": 38
+    },
+    {
+     "budget": 128,
+     "calls": 92386,
+     "proofs": 39
+    },
+    {
+     "budget": 192,
+     "calls": 137826,
+     "proofs": 42
+    },
+    {
+     "budget": 256,
+     "calls": 181065,
+     "proofs": 45
+    },
+    {
+     "budget": 384,
+     "calls": 263689,
+     "proofs": 46
+    },
+    {
+     "budget": 512,
+     "calls": 344432,
+     "proofs": 48
+    }
+   ],
+   "matched": [
+    {
+     "budget": 1,
+     "calls": 751,
+     "fixed_proofs": 1,
+     "rule_proofs_at_same_calls": 1.8,
+     "rule_calls_for_same_proofs": 538.0
+    },
+    {
+     "budget": 2,
+     "calls": 1501,
+     "fixed_proofs": 2,
+     "rule_proofs_at_same_calls": 5.1,
+     "rule_calls_for_same_proofs": 806.0
+    },
+    {
+     "budget": 3,
+     "calls": 2250,
+     "fixed_proofs": 4,
+     "rule_proofs_at_same_calls": 6.0,
+     "rule_calls_for_same_proofs": 1343.0
+    },
+    {
+     "budget": 4,
+     "calls": 2997,
+     "fixed_proofs": 4,
+     "rule_proofs_at_same_calls": 6.6,
+     "rule_calls_for_same_proofs": 1343.0
+    },
+    {
+     "budget": 6,
+     "calls": 4490,
+     "fixed_proofs": 7,
+     "rule_proofs_at_same_calls": 10.0,
+     "rule_calls_for_same_proofs": 3116.0
+    },
+    {
+     "budget": 8,
+     "calls": 5976,
+     "fixed_proofs": 9,
+     "rule_proofs_at_same_calls": 17.0,
+     "rule_calls_for_same_proofs": 3649.0
+    },
+    {
+     "budget": 12,
+     "calls": 8938,
+     "fixed_proofs": 13,
+     "rule_proofs_at_same_calls": 17.9,
+     "rule_calls_for_same_proofs": 5078.0
+    },
+    {
+     "budget": 16,
+     "calls": 11884,
+     "fixed_proofs": 16,
+     "rule_proofs_at_same_calls": 19.4,
+     "rule_calls_for_same_proofs": 5656.0
+    },
+    {
+     "budget": 24,
+     "calls": 17752,
+     "fixed_proofs": 19,
+     "rule_proofs_at_same_calls": 21.3,
+     "rule_calls_for_same_proofs": 10624.0
+    },
+    {
+     "budget": 32,
+     "calls": 23601,
+     "fixed_proofs": 22,
+     "rule_proofs_at_same_calls": 25.6,
+     "rule_calls_for_same_proofs": 19167.0
+    },
+    {
+     "budget": 48,
+     "calls": 35194,
+     "fixed_proofs": 29,
+     "rule_proofs_at_same_calls": 31.3,
+     "rule_calls_for_same_proofs": 26999.0
+    },
+    {
+     "budget": 64,
+     "calls": 46721,
+     "fixed_proofs": 33,
+     "rule_proofs_at_same_calls": 35.2,
+     "rule_calls_for_same_proofs": 40208.0
+    },
+    {
+     "budget": 96,
+     "calls": 69595,
+     "fixed_proofs": 38,
+     "rule_proofs_at_same_calls": 39.2,
+     "rule_calls_for_same_proofs": 59753.0
+    },
+    {
+     "budget": 128,
+     "calls": 92386,
+     "fixed_proofs": 39,
+     "rule_proofs_at_same_calls": 41.2,
+     "rule_calls_for_same_proofs": 67566.0
+    },
+    {
+     "budget": 192,
+     "calls": 137826,
+     "fixed_proofs": 42,
+     "rule_proofs_at_same_calls": 42.7,
+     "rule_calls_for_same_proofs": 102080.0
+    },
+    {
+     "budget": 256,
+     "calls": 181065,
+     "fixed_proofs": 45,
+     "rule_proofs_at_same_calls": 43.3,
+     "rule_calls_for_same_proofs": 212183.0
+    },
+    {
+     "budget": 384,
+     "calls": 263689,
+     "fixed_proofs": 46,
+     "rule_proofs_at_same_calls": 47.0,
+     "rule_calls_for_same_proofs": 224504.0
+    },
+    {
+     "budget": 512,
+     "calls": 344432,
+     "fixed_proofs": 48,
+     "rule_proofs_at_same_calls": 48,
+     "rule_calls_for_same_proofs": 282735.0
+    }
+   ],
+   "oracle_calls": 3458
+  }
+ },
+ "bits_vs_speedup": {
+  "explore": {
+   "memory": {
+    "both_proved": 115,
+    "mean_bits_removed": 3.7730710105322927,
+    "mean_log2_speedup": 3.0160555294516302,
+    "corr": 0.3181838719353855
+   },
+   "memory_online": {
+    "both_proved": 115,
+    "mean_bits_removed": 4.529102546082249,
+    "mean_log2_speedup": 3.3648582350364995,
+    "corr": 0.20605482164310301
+   },
+   "control": {
+    "both_proved": 115,
+    "mean_bits_removed": 3.306147847220758,
+    "mean_log2_speedup": 2.6662555003848887,
+    "corr": 0.39589986512655667
+   }
+  },
+  "confirm": {
+   "memory": {
+    "both_proved": 47,
+    "mean_bits_removed": 2.9470935991560956,
+    "mean_log2_speedup": 2.3728902701608776,
+    "corr": 0.6288357503694377
+   },
+   "memory_online": {
+    "both_proved": 47,
+    "mean_bits_removed": 3.36071846210493,
+    "mean_log2_speedup": 2.7375503448944603,
+    "corr": 0.6292012734270165
+   },
+   "control": {
+    "both_proved": 48,
+    "mean_bits_removed": 3.517799680561401,
+    "mean_log2_speedup": 2.841453446727153,
+    "corr": 0.6196055364418115
+   }
+  }
+ }
+}

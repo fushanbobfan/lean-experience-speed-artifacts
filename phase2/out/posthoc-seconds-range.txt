@@ -1,0 +1,27 @@
+Effects are in fraction of the fold's theorems, stop minus tuned, as in the registered H2.
+
+explore: 5 folds, 485 theorems
+  tuned search, one call on every theorem: 0.37 to 2.12 s per theorem (median 0.61); share of the registered grid below it 0.42
+    per fold: 1.1517 0.4167 0.3748 2.1227 0.6064 s per theorem
+  registered effect: mean +0.0179, t +4.53, one-sided p 0.005295, 5 of 5 folds > 0
+    from budgets below that time: +0.0162 (91%)
+    from budgets above it:        +0.0017
+  range 0.61 to 30 s per theorem: mean +0.0087, t +2.42, one-sided p 0.036240, 4 of 5 folds > 0
+  range 1.21 to 30 s per theorem: mean +0.0046, t +1.55, one-sided p 0.098161, 3 of 5 folds > 0
+
+confirm: 10 folds, 1071 theorems
+  tuned search, one call on every theorem: 0.28 to 2.13 s per theorem (median 1.12); share of the registered grid below it 0.47
+    per fold: 1.4430 1.0462 0.4042 0.2826 1.1985 1.8623 0.7594 1.7653 2.1317 0.7243 s per theorem
+  registered effect: mean +0.0077, t +3.46, one-sided p 0.003555, 9 of 10 folds > 0
+    from budgets below that time: +0.0062 (81%)
+    from budgets above it:        +0.0015
+  range 1.12 to 30 s per theorem: mean +0.0053, t +2.48, one-sided p 0.017451, 8 of 10 folds > 0
+  range 2.24 to 30 s per theorem: mean +0.0023, t +1.56, one-sided p 0.076939, 7 of 10 folds > 0
+
+pooled sealed slice, 1071 theorems: tuned search at one call per theorem proves 21 in 0.38 h
+  0.04 h: stop 8 proofs; tuned search on a random 10% of the theorems 2.1 expected
+  0.10 h: stop 14 proofs; tuned search on a random 25% of the theorems 5.2 expected
+  0.19 h: stop 20 proofs; tuned search on a random 50% of the theorems 10.5 expected
+  0.29 h: stop 26 proofs; tuned search on a random 75% of the theorems 15.8 expected
+  registered seconds heights: stop 25.15, tuned 16.78; gap 8.37 = 6.49 below 0.38 h + 1.88 above
+  heights from 0.38 h to 8.9 h: stop 37.83, tuned 34.17

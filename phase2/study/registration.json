@@ -1,0 +1,342 @@
+{
+ "title": "Deciding when to stop and what to try with a forecaster: Gittins-index rules against Levin tree search and LubyTS in Lean proof search, scored on total cost",
+ "question": "On Mathlib theorems posed by the proof-graphs harness, with the tactic pool and memory proposer of registration fe70d7bcf4fc, do searches that use a forecaster's Gittins index (section 6 of arXiv 2510.12066; Re-FORC, arXiv 2511.02130), either to stop working on a theorem or to choose the next (state, tactic) pair, prove more theorems for the same total tactic calls than Levin tree search with the same memory, failed theorems included?",
+ "background": "Registration fe70d7bcf4fc found that the memory proposer cuts the calls to a proof about fourfold on the theorems some arm proved (H1, a discovery), while 98.3 to 98.6% of every arm's calls over both rounds went to theorems it never proved. Achille's review of the project (2026-11-12) proposed choosing the nodes to explore as a Pandora's box problem with a forecaster of the cost to finish and the chance of success, and to consider Luby search. Levin tree search orders pairs by depth over path probability (Orseau, Lelis, Lattimore and Weber, 2018); LubyTS samples trajectories and restarts them on Luby's schedule (same paper). The Gittins index rule is optimal for independent boxes (Weitzman, 1979; Scully and Terenin, arXiv 2506.10872); proof states and theorems are not independent, so here it is a policy to measure. Development (phase2/PLAN.md) replayed every search on the depth-two graphs of slice-1 theorems out of fold. The tuned memory setting (k 16, lambda 0.9) and the choice of the stopping rule were made on the slice-1 development folds, so the explore stage scores them retrospectively; the confirm stage on the sealed slice is the test. Two read-only code reviews (Codex, 2026-11-13) found 22 issues in the replay and evaluation code, all fixed before this registration.",
+ "unit": "One theorem, posed as in fe70d7bcf4fc, with its search graph to depth two collected in Lean (phase2/collect_depth2.py): every pool tactic at the root and at every distinct state one tactic reaches, each call's outcome and seconds. Every search is replayed exactly on that graph (phase2/replay.py); proofs of more than two tactics are outside every search.",
+ "slices": "Development: the collected slice-1 graphs pinned below (slice 1 of fe70d7bcf4fc, every 50th Mathlib module from index 0), and the registered results of slices 1 and 2. Test: slice 5, every 50th module from index 40 (disjoint from slices 1 to 4), tasks by scripts/build_slice.py with the harness's extractor and step counter, goals by scripts/extract_experience.py, graphs collected after this registration with --sealed.",
+ "folds": "Explore seeds 1-5: the registered module folds of slice 1 (scored out of fold). Confirm seeds 501-510: a 10-fold partition of slice 5's modules made as in experience_speed/folds.py (sorted names, random.Random(20261022), ten near-equal parts).",
+ "forecasters": "Theorem level (phase2/offline_budget.py features and Hazard, C 0.1): a discrete-time hazard of the memory arm's first proof over the bins 1, 2, 4, ..., 512 calls from goal-text features (sizes, symbols, module area, frequent tokens, similarity to the experience), trained on the registered memory-arm results of slices 1 and 2 outside the scored fold (all of them for the test). Pair level (phase2/forecast.py, phase2/evaluate.py): gradient-boosted trees on state features, the tactic, the depth and the memory's probability; targets close, new state, new state closable in one more step, seconds; trained on the pinned development graphs outside the scored fold (all of them for the test), with weights undoing the subsampling of failed pairs; constants from three inner folds.",
+ "arms": {
+  "lts_memory": {
+   "policy": "Levin tree search with the registered memory proposer (k 8, lambda 0.5); budgets 1 to 1024 calls per theorem"
+  },
+  "lts_memory_tuned": {
+   "policy": "as lts_memory with the best setting of the development grid",
+   "memory_k": 16,
+   "memory_lambda": 0.9
+  },
+  "lts_memory_theorem_stop": {
+   "policy": "lts_memory's order, stopped on each theorem at the first bin edge where the theorem-level Gittins index (best ratio of P(first proof by a later edge) to expected calls to it, from the theorem-level hazards) is below lam; lam over 41 log-spaced values from 1e-5 to 1"
+  },
+  "pandora_bayes": {
+   "policy": "the Pandora rule on pairs: open the pair with the highest forecast chance of a proof per expected call while that ratio is at least lam; each forecast shifted in logit space by a theorem-level term whose posterior every failed call updates (spread fitted on inner folds); lam over 20 log-spaced values from 1e-6 to 0.6"
+  },
+  "pandora_calls": {
+   "policy": "as pandora_bayes without the theorem-level term; lam over 40 values"
+  },
+  "pandora_split": {
+   "policy": "the Pandora rule with a state-closability forecaster and the memory's order within each state"
+  },
+  "lts_memory_stop": {
+   "policy": "lts_memory's order, stopped at the first call where the pair-level Gittins index of the next 32 frontier pairs is below lam"
+  },
+  "lts_learned": {
+   "policy": "Levin tree search with a proposer proportional to the pair forecaster's chance"
+  },
+  "luby_memory": {
+   "policy": "LubyTS with the memory proposer, unit 1, seed from SHA-256 of 'luby' and the theorem id"
+  },
+  "lts_frequency": {
+   "policy": "Levin tree search with the memory over all 149 experience proofs (their tactic frequencies)"
+  },
+  "lts_uniform": {
+   "policy": "Levin tree search with the uniform proposer"
+  },
+  "pandora_seconds": {
+   "policy": "as pandora_calls with forecast seconds as the cost"
+  },
+  "lts_tuned_theorem_stop": {
+   "policy": "lts_memory_tuned's order, stopped on each theorem by the theorem-level Gittins index as in lts_memory_theorem_stop",
+   "memory_k": 16,
+   "memory_lambda": 0.9
+  },
+  "lts_tuned_seconds": {
+   "policy": "Levin tree search with the tuned memory and each tactic's mean seconds (over the development graphs) as its step cost",
+   "memory_k": 16,
+   "memory_lambda": 0.9
+  }
+ },
+ "metrics": {
+  "height_calls": "Mean, over total budgets of 1 to 600 calls per theorem (41 log-spaced points), of the fraction of the fold's theorems proved within that total, taking for each budget the best of the arm's settings that fit it (the same retrospective envelope for every arm). It starts at one call per theorem, the least every arm can spend.",
+  "height_seconds": "The same with total seconds, the budgets scaled by 0.05 s per call.",
+  "height_triage": "The same over 0.1 to 1 call per theorem (11 points): budgets too small to try every theorem once, where an arm can only score by choosing which theorems to try.",
+  "proved_fraction_max": "Fraction proved at the arm's most generous setting."
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Levin tree search with the tuned memory (k 16, lambda 0.9) proves more theorems per total call than with the registered memory (k 8, lambda 0.5).",
+   "metric": "height_calls",
+   "test": "paired_t",
+   "compare": [
+    "lts_memory_tuned",
+    "lts_memory"
+   ],
+   "direction": "greater"
+  },
+  {
+   "id": "H2",
+   "statement": "Stopping each theorem by the theorem-level Gittins index proves more theorems per total second than the same tuned search without it.",
+   "metric": "height_seconds",
+   "test": "paired_t",
+   "compare": [
+    "lts_tuned_theorem_stop",
+    "lts_memory_tuned"
+   ],
+   "direction": "greater"
+  },
+  {
+   "id": "H3",
+   "statement": "Under budgets too small to try every theorem once, the Gittins stop proves more theorems than the same tuned search without it.",
+   "metric": "height_triage",
+   "test": "paired_t",
+   "compare": [
+    "lts_tuned_theorem_stop",
+    "lts_memory_tuned"
+   ],
+   "direction": "greater"
+  },
+  {
+   "id": "H4",
+   "statement": "The Gittins stop changes the theorems proved per total call of the tuned search.",
+   "metric": "height_calls",
+   "test": "paired_t",
+   "compare": [
+    "lts_tuned_theorem_stop",
+    "lts_memory_tuned"
+   ],
+   "direction": "two-sided"
+  },
+  {
+   "id": "H5",
+   "statement": "LubyTS and Levin tree search with the same registered memory differ in theorems proved per total call.",
+   "metric": "height_calls",
+   "test": "paired_t",
+   "compare": [
+    "luby_memory",
+    "lts_memory"
+   ],
+   "direction": "two-sided"
+  },
+  {
+   "id": "H6",
+   "statement": "The memory over all experience proofs (their tactic frequencies) and the registered similarity memory differ in theorems proved per total call.",
+   "metric": "height_calls",
+   "test": "paired_t",
+   "compare": [
+    "lts_frequency",
+    "lts_memory"
+   ],
+   "direction": "two-sided"
+  }
+ ],
+ "alpha": 0.05,
+ "explore_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "confirm_seeds": [
+  501,
+  502,
+  503,
+  504,
+  505,
+  506,
+  507,
+  508,
+  509,
+  510
+ ],
+ "stopping_rule": "Fixed folds; every registered run is reported. The sealed collection covers every posable slice-5 theorem (data/experience-slice5.jsonl); a confirm fold with a theorem that has neither a graph nor a logged failure to pose fails instead of scoring.",
+ "secondary_metrics": [
+  "proved_fraction_max and calls_per_theorem_max per arm",
+  "every arm's three heights, the arms not named in a hypothesis reported, not tested: lts_memory_theorem_stop, pandora_bayes, pandora_calls, pandora_split, pandora_seconds, lts_memory_stop, lts_learned, lts_uniform, lts_tuned_seconds"
+ ],
+ "checker_validation": {
+  "command": [
+   "python",
+   "-m",
+   "pytest",
+   "-q",
+   "../test_replay.py"
+  ],
+  "known_good": "On hand-built graphs the replayed Levin tree search equals experience_speed/search.py call for call; the Pandora rule opens boxes in p/c order and stops below lam; LubyTS follows Luby's sequence; the split and failure-learning rules follow their stated indices.",
+  "known_bad": [
+   "../test_replay.py::test_pandora_with_a_fifo_order_would_differ",
+   "../test_replay.py::test_a_complete_state_at_depth_two_stays_out_of_the_depth2_world"
+  ]
+ },
+ "dependencies": [
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\__init__.py",
+   "sha256": "d1863b8a251e6523d7ce23db75cc8ca71823182720697b8a8ad9b9c6a351ddc7"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\checks.py",
+   "sha256": "20642e3e0a37c34bae1f93ee483623295f5106fe002c445cd4e959e23574b460"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\folds.py",
+   "sha256": "9515565dd48ad32dbde67da949560e6662f71af54e4e2d388c13d9c33a359a96"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\inputs.py",
+   "sha256": "48f0b9a32adf859fbb6bc54bb2cb72741482c875b8640dede35ad5d9e3302e15"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\lean_env.py",
+   "sha256": "36508af737431c72b087f0cac842257e308c8185b987c71f8f5092535f8d9c84"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\metrics.py",
+   "sha256": "3159b25d6418341cd14a65358506a0d288497c80394538a44ce159eb791226c9"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\policies.py",
+   "sha256": "6d2d4c8a17be5457b155ff24465cec0289313683407317c8433b917d238dcf85"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\pool.py",
+   "sha256": "99bd194816bfd1775fb53d6384c3294e4d476a8c709ba206b896e6750abb9ff6"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\proof_text.py",
+   "sha256": "538a49c1651b21639223261b3d0afea5fbbb058b67f89caee1a2a518d19670e2"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\search.py",
+   "sha256": "6f6fe6ad47e6d2d67fa7bd321f0c9cce631a6f9a192daa7694bf7be7bab2c283"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\study.py",
+   "sha256": "6a790c15e36a526c7814091afd5fa5b849e5c7fcb6911c3a825f333e1bd9c2ee"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\experience_speed\\tfidf.py",
+   "sha256": "4f6115950addcac15dab80c9b1a7da75ab7363c24cbb09a90cce1982ca73cd69"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\replay.py",
+   "sha256": "45567f250d5c23f1d8055be7ec6fe89d07a0417217439ca9ce907730fcf76936"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\forecast.py",
+   "sha256": "b51e615831b8af9426fd3c99cb43e097c4a30d5e04497dcc85755c49b5644ea9"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\evaluate.py",
+   "sha256": "fbb7de3622560f2f140a548d6113c3d40c9000383fea450c72b20063522190b4"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\offline_budget.py",
+   "sha256": "97d285a2e005f5e623024beaf97c16ab234496e2cad6332664a1908a80c6a690"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\collect_depth2.py",
+   "sha256": "5bc2008bd35a63d9fc93ba4448e06ca32f310f9fecb18993d8353b3fe5c7e973"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\test_replay.py",
+   "sha256": "85b8d6e73c524618da66da18e74a7285cb2d80720516fdc0b6aeee184e34b432"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\study\\experiment.py",
+   "sha256": "90d29966aed4b373d8cf7425c4ac7fe1eff6626b79d974c8a23e68c43fe46814"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\phase2\\data\\dev-graphs-frozen.jsonl",
+   "sha256": "9d2a26bf8615e1d40698cada28f25e20647d5bc168c49e52c4014b66b6e9cbd7"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-1.jsonl",
+   "sha256": "94174051f8b21a42cb2d6ecb0d65867bb2838d8647d0d8b065aed6dfef41285f"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-101.jsonl",
+   "sha256": "f6851d6d782be75eb654edf8a033a7a1399713cb7d2952818e8e4cc6ec5cd0be"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-102.jsonl",
+   "sha256": "f04c891141033b881ecd634b06f53f30c137025a98bbec834c559ad00be035d4"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-103.jsonl",
+   "sha256": "07c42fbb46c7ef2041d13f6f00f9d66dc2eef3412f67b404219c6a057fe64ea1"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-104.jsonl",
+   "sha256": "31e431417321885229b8e6d84ad9aa82abe8223c4dff85730bcfa3249741c327"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-105.jsonl",
+   "sha256": "5e867db260f65573e8c5cfb549a29633f38ccd0994743310bdca5d9256bed655"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-2.jsonl",
+   "sha256": "5b3e741ec357840fed41097eb0dfa9c587a3543091d1004609598f72d33dc2ef"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-3.jsonl",
+   "sha256": "c0c00a7188f66feb0f8666260e5a3bec3bfac4649c772d3a465f91000b35e19c"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-4.jsonl",
+   "sha256": "890e2fae8cbe9ebb7cbdbda1ccec1a73fd7586001907c4979cab8a9fd2b73ee3"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\results\\fold-5.jsonl",
+   "sha256": "0844df7d7d82142d9a71c082d27fdeaa082e70ceb42f7df7b4a32562b0fc7826"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice1.jsonl",
+   "sha256": "f5c2bd10387772d45b43575425262a2bd6678ef0212bcdef3937f43a2eeea1e9"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice2.jsonl",
+   "sha256": "b2369620c68c0697a70a4ba9773f8a50ba186056659f4bb5dfe4a42e5ef2c35e"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice3.jsonl",
+   "sha256": "94a55755724c6334750ab345db9d358467c4f899013f126392086bd91ec5d917"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice4.jsonl",
+   "sha256": "3993deaac74885cca7efbdb6b43c4fc894618115403068f38dd3f685d7ede6a0"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\experience-slice5.jsonl",
+   "sha256": "c643165c9aa2603223a359ec9c5ff2f99737e0c1f2a818f789aba337859cc688"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\slice3-found.jsonl",
+   "sha256": "012734746b3dd1a0651be42e76548ebeab134e2877e067db5d58666d74f00695"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\slice4-found.jsonl",
+   "sha256": "ce64bb8bcb18b7cb74bbd789b307f2bf0ff403fce7293b69453bfc2e38790ee2"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\slice5-tasks.json",
+   "sha256": "6a131b266f4783aaff62a603af32732c183a40706e70184a6d69375850af49ee"
+  },
+  {
+   "path": "D:\\ucla\\research\\lean-experience-speed\\data\\slice5-modules.json",
+   "sha256": "148bba7e3a90f74b1cc9cb5083ee347b19c01fe578319c66895a2bfd008f5187"
+  },
+  {
+   "path": "D:\\ucla\\Rowling的神奇知识库\\LEAN with Rowling!\\proof-graphs\\scripts\\search_harness.py",
+   "sha256": "9d3371f05e98532b26b384e092c80204ba745d9ae3a09a047f1511ab7deae3b0"
+  },
+  {
+   "path": "D:\\ucla\\Rowling的神奇知识库\\LEAN with Rowling!\\proof-graphs\\scripts\\lean_repl.py",
+   "sha256": "3593c519c260e43e83ad45faf6b315d7c63e6dcec9cfeafda47b2bbc5c6374f4"
+  },
+  {
+   "path": "D:\\ucla\\Rowling的神奇知识库\\LEAN with Rowling!\\proof-graphs\\scripts\\run_linearizations.py",
+   "sha256": "cd7cc1125c94b0af5da05d3d20a77153f88ebac553cb59273506f6b18ef7b41d"
+  }
+ ]
+}

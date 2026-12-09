@@ -1,0 +1,21 @@
+{
+ "graphs": 289,
+ "pairs": 228492,
+ "closing_pairs": 396,
+ "auc_forecaster": 0.7889968655320743,
+ "auc_memory": 0.7080226033660113,
+ "logloss_bits_per_pair": 0.019894208707954265,
+ "base_rate": 0.0017331022530329288,
+ "closable_states": 101,
+ "mean_log2_rank_forecaster": 0.6183670129790108,
+ "median_rank_forecaster": 1,
+ "mean_log2_rank_memory": 0.37106001301142827,
+ "median_rank_memory": 1,
+ "mean_log2_rank_shuffle": 4.1524588664850715,
+ "median_rank_shuffle": 18,
+ "mean_bits_forecaster_over_memory": -0.0020131618362594604,
+ "auc_forecaster_depth0": 0.7289680092036539,
+ "auc_memory_depth0": 0.7111738925136432,
+ "auc_forecaster_depth1": 0.8046108591035532,
+ "auc_memory_depth1": 0.7071600380581368
+}

@@ -1,0 +1,111 @@
+{
+ "theorems": 485,
+ "provable_by_some_setting": 51,
+ "settings": {
+  "uniform": {
+   "proved": 50,
+   "mean_log2_calls": 4.908534681222744,
+   "both_proved": 0,
+   "mean_bits_removed": null,
+   "mean_log2_speedup": null
+  },
+  "memory_10_draw0": {
+   "proved": 51,
+   "mean_log2_calls": 2.1357153771493524,
+   "both_proved": 50,
+   "mean_bits_removed": 3.5535227798272127,
+   "mean_log2_speedup": 2.7985896869205407
+  },
+  "memory_10_draw1": {
+   "proved": 51,
+   "mean_log2_calls": 2.099703699512599,
+   "both_proved": 50,
+   "mean_bits_removed": 3.23275609831485,
+   "mean_log2_speedup": 2.8203712878398868
+  },
+  "memory_10_draw2": {
+   "proved": 51,
+   "mean_log2_calls": 2.1559742492921252,
+   "both_proved": 50,
+   "mean_bits_removed": 3.4817316915047316,
+   "mean_log2_speedup": 2.7806326743928107
+  },
+  "memory_20_draw0": {
+   "proved": 51,
+   "mean_log2_calls": 2.364851521672566,
+   "both_proved": 50,
+   "mean_bits_removed": 3.058611274195039,
+   "mean_log2_speedup": 2.5687040053828003
+  },
+  "memory_20_draw1": {
+   "proved": 51,
+   "mean_log2_calls": 1.8345480989866791,
+   "both_proved": 50,
+   "mean_bits_removed": 3.806984770342814,
+   "mean_log2_speedup": 3.1077605107630912
+  },
+  "memory_20_draw2": {
+   "proved": 51,
+   "mean_log2_calls": 1.8650955572805181,
+   "both_proved": 50,
+   "mean_bits_removed": 3.941397324978329,
+   "mean_log2_speedup": 3.0771850302165653
+  },
+  "memory_40_draw0": {
+   "proved": 51,
+   "mean_log2_calls": 2.2605480232400184,
+   "both_proved": 50,
+   "mean_bits_removed": 3.4318485068821114,
+   "mean_log2_speedup": 2.656834708469383
+  },
+  "memory_40_draw1": {
+   "proved": 51,
+   "mean_log2_calls": 2.192554861728256,
+   "both_proved": 50,
+   "mean_bits_removed": 3.2964684280621555,
+   "mean_log2_speedup": 2.745263272876167
+  },
+  "memory_40_draw2": {
+   "proved": 51,
+   "mean_log2_calls": 1.745063529563573,
+   "both_proved": 50,
+   "mean_bits_removed": 3.7479229686497244,
+   "mean_log2_speedup": 3.1823677689628482
+  },
+  "memory_75_draw0": {
+   "proved": 51,
+   "mean_log2_calls": 1.9212904822727241,
+   "both_proved": 50,
+   "mean_bits_removed": 3.745422566187198,
+   "mean_log2_speedup": 3.019430119318148
+  },
+  "memory_75_draw1": {
+   "proved": 51,
+   "mean_log2_calls": 2.2797129682522077,
+   "both_proved": 50,
+   "mean_bits_removed": 3.0796330111902637,
+   "mean_log2_speedup": 2.6572864645569503
+  },
+  "memory_75_draw2": {
+   "proved": 51,
+   "mean_log2_calls": 1.9200209149136926,
+   "both_proved": 50,
+   "mean_bits_removed": 3.435923889836654,
+   "mean_log2_speedup": 3.021016534046106
+  },
+  "memory_149_draw0": {
+   "proved": 51,
+   "mean_log2_calls": 1.8409477305002928,
+   "both_proved": 50,
+   "mean_bits_removed": 3.882511113574796,
+   "mean_log2_speedup": 3.101232886619205
+  },
+  "memory_149_plus_other_folds": {
+   "proved": 50,
+   "mean_log2_calls": 2.0966044146672234,
+   "both_proved": 50,
+   "mean_bits_removed": 3.663852524167053,
+   "mean_log2_speedup": 2.8681688718866316
+  }
+ }
+}

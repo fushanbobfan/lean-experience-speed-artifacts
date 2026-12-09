@@ -1,0 +1,4547 @@
+{
+ "theorems": 311,
+ "provable_in_graph": 29,
+ "folds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "fold_info": {
+  "1": {
+   "train": 215,
+   "vocab": 7,
+   "hardness_sd": 3.0
+  },
+  "2": {
+   "train": 280,
+   "vocab": 12,
+   "hardness_sd": 3.0
+  },
+  "3": {
+   "train": 222,
+   "vocab": 7,
+   "hardness_sd": 3.0
+  },
+  "4": {
+   "train": 263,
+   "vocab": 11,
+   "hardness_sd": 3.0
+  },
+  "5": {
+   "train": 264,
+   "vocab": 15,
+   "hardness_sd": 3.0
+  }
+ },
+ "grid_per_theorem": [
+  0.5,
+  0.5969659158096351,
+  0.7127366092768728,
+  0.8509589253760449,
+  1.0159869484069872,
+  1.2130191582128271,
+  1.4482621853543063,
+  1.7291263236249939,
+  2.064458958666684,
+  2.4648232658237252,
+  2.9428309563827115,
+  3.513539553899899,
+  4.194926715054462,
+  5.00845653641358,
+  5.979755686105773,
+  7.139420658948009,
+  8.523981584038257,
+  10.177052945319726,
+  12.150707463491866,
+  14.507116417356785,
+  17.320508075688767,
+  20.679505931383456,
+  24.689920393638207,
+  29.478081878110444,
+  35.19482028935523,
+  42.02021625158093,
+  50.169273754287836,
+  59.89869290446547,
+  71.51495613102867,
+  85.38398256169083,
+  101.94265469082728,
+  121.71258043515024,
+  145.31652409004673,
+  173.49802377137533,
+  207.14481330368187,
+  247.3167863580965,
+  295.27938372671395,
+  352.543455452245,
+  420.9128534934856,
+  502.5412541235704,
+  600.0
+ ],
+ "seconds_per_call_scale": 0.05,
+ "arms": {
+  "lts_uniform": [
+   {
+    "setting": 1,
+    "proofs": 2,
+    "calls": 311,
+    "seconds": 34.4
+   },
+   {
+    "setting": 2,
+    "proofs": 3,
+    "calls": 620,
+    "seconds": 107.1
+   },
+   {
+    "setting": 3,
+    "proofs": 3,
+    "calls": 928,
+    "seconds": 112.2
+   },
+   {
+    "setting": 4,
+    "proofs": 5,
+    "calls": 1236,
+    "seconds": 129.0
+   },
+   {
+    "setting": 6,
+    "proofs": 7,
+    "calls": 1846,
+    "seconds": 175.6
+   },
+   {
+    "setting": 8,
+    "proofs": 9,
+    "calls": 2453,
+    "seconds": 231.5
+   },
+   {
+    "setting": 12,
+    "proofs": 10,
+    "calls": 3658,
+    "seconds": 270.0
+   },
+   {
+    "setting": 16,
+    "proofs": 12,
+    "calls": 4861,
+    "seconds": 300.2
+   },
+   {
+    "setting": 24,
+    "proofs": 15,
+    "calls": 7239,
+    "seconds": 471.9
+   },
+   {
+    "setting": 32,
+    "proofs": 16,
+    "calls": 9602,
+    "seconds": 542.0
+   },
+   {
+    "setting": 48,
+    "proofs": 18,
+    "calls": 14305,
+    "seconds": 801.8
+   },
+   {
+    "setting": 64,
+    "proofs": 20,
+    "calls": 18970,
+    "seconds": 1169.7
+   },
+   {
+    "setting": 96,
+    "proofs": 24,
+    "calls": 28225,
+    "seconds": 1822.7
+   },
+   {
+    "setting": 128,
+    "proofs": 25,
+    "calls": 37378,
+    "seconds": 2326.3
+   },
+   {
+    "setting": 192,
+    "proofs": 25,
+    "calls": 55682,
+    "seconds": 3668.2
+   },
+   {
+    "setting": 256,
+    "proofs": 27,
+    "calls": 73767,
+    "seconds": 4764.3
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 106301,
+    "seconds": 7116.2
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 133219,
+    "seconds": 8952.3
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 174233,
+    "seconds": 11837.0
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 199441,
+    "seconds": 14016.4
+   }
+  ],
+  "lts_memory": [
+   {
+    "setting": 1,
+    "proofs": 20,
+    "calls": 311,
+    "seconds": 320.6
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 602,
+    "seconds": 801.4
+   },
+   {
+    "setting": 3,
+    "proofs": 24,
+    "calls": 890,
+    "seconds": 1009.5
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1177,
+    "seconds": 1124.0
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1751,
+    "seconds": 1272.0
+   },
+   {
+    "setting": 8,
+    "proofs": 24,
+    "calls": 2325,
+    "seconds": 1386.2
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3471,
+    "seconds": 1511.5
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4615,
+    "seconds": 1526.3
+   },
+   {
+    "setting": 24,
+    "proofs": 25,
+    "calls": 6903,
+    "seconds": 1588.9
+   },
+   {
+    "setting": 32,
+    "proofs": 26,
+    "calls": 9190,
+    "seconds": 1621.3
+   },
+   {
+    "setting": 48,
+    "proofs": 26,
+    "calls": 13750,
+    "seconds": 1682.1
+   },
+   {
+    "setting": 64,
+    "proofs": 26,
+    "calls": 18310,
+    "seconds": 1811.1
+   },
+   {
+    "setting": 96,
+    "proofs": 26,
+    "calls": 27430,
+    "seconds": 2054.3
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36475,
+    "seconds": 8219.7
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54523,
+    "seconds": 10593.7
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72397,
+    "seconds": 12293.1
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104890,
+    "seconds": 13963.1
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131808,
+    "seconds": 14815.0
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172822,
+    "seconds": 15590.7
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198030,
+    "seconds": 16231.9
+   }
+  ],
+  "lts_frequency": [
+   {
+    "setting": 1,
+    "proofs": 22,
+    "calls": 311,
+    "seconds": 163.8
+   },
+   {
+    "setting": 2,
+    "proofs": 25,
+    "calls": 600,
+    "seconds": 1488.5
+   },
+   {
+    "setting": 3,
+    "proofs": 25,
+    "calls": 886,
+    "seconds": 1544.7
+   },
+   {
+    "setting": 4,
+    "proofs": 25,
+    "calls": 1172,
+    "seconds": 1553.2
+   },
+   {
+    "setting": 6,
+    "proofs": 25,
+    "calls": 1744,
+    "seconds": 1571.1
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2316,
+    "seconds": 1645.5
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3460,
+    "seconds": 1678.6
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4604,
+    "seconds": 1722.1
+   },
+   {
+    "setting": 24,
+    "proofs": 25,
+    "calls": 6892,
+    "seconds": 1772.7
+   },
+   {
+    "setting": 32,
+    "proofs": 27,
+    "calls": 9172,
+    "seconds": 2196.2
+   },
+   {
+    "setting": 48,
+    "proofs": 27,
+    "calls": 13716,
+    "seconds": 2236.0
+   },
+   {
+    "setting": 64,
+    "proofs": 27,
+    "calls": 18260,
+    "seconds": 2270.4
+   },
+   {
+    "setting": 96,
+    "proofs": 27,
+    "calls": 27348,
+    "seconds": 2338.6
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36388,
+    "seconds": 9581.2
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54436,
+    "seconds": 10719.2
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72310,
+    "seconds": 14652.5
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104803,
+    "seconds": 15433.5
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131721,
+    "seconds": 16029.6
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172735,
+    "seconds": 16431.7
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197943,
+    "seconds": 16649.4
+   }
+  ],
+  "lts_learned": [
+   {
+    "setting": 1,
+    "proofs": 12,
+    "calls": 311,
+    "seconds": 206.7
+   },
+   {
+    "setting": 2,
+    "proofs": 19,
+    "calls": 610,
+    "seconds": 484.0
+   },
+   {
+    "setting": 3,
+    "proofs": 22,
+    "calls": 902,
+    "seconds": 617.8
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1191,
+    "seconds": 775.3
+   },
+   {
+    "setting": 6,
+    "proofs": 23,
+    "calls": 1767,
+    "seconds": 1137.9
+   },
+   {
+    "setting": 8,
+    "proofs": 24,
+    "calls": 2342,
+    "seconds": 1285.2
+   },
+   {
+    "setting": 12,
+    "proofs": 24,
+    "calls": 3490,
+    "seconds": 1384.3
+   },
+   {
+    "setting": 16,
+    "proofs": 24,
+    "calls": 4638,
+    "seconds": 1536.8
+   },
+   {
+    "setting": 24,
+    "proofs": 24,
+    "calls": 6934,
+    "seconds": 1746.1
+   },
+   {
+    "setting": 32,
+    "proofs": 25,
+    "calls": 9224,
+    "seconds": 1938.9
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13800,
+    "seconds": 2123.0
+   },
+   {
+    "setting": 64,
+    "proofs": 25,
+    "calls": 18376,
+    "seconds": 2491.9
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27528,
+    "seconds": 2600.6
+   },
+   {
+    "setting": 128,
+    "proofs": 28,
+    "calls": 36607,
+    "seconds": 6443.5
+   },
+   {
+    "setting": 192,
+    "proofs": 28,
+    "calls": 54719,
+    "seconds": 8605.0
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72619,
+    "seconds": 10899.0
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 105112,
+    "seconds": 13161.9
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 132030,
+    "seconds": 14636.2
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 173044,
+    "seconds": 15871.3
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198252,
+    "seconds": 16439.0
+   }
+  ],
+  "luby_memory": [
+   {
+    "setting": 1,
+    "proofs": 6,
+    "calls": 311,
+    "seconds": 157.0
+   },
+   {
+    "setting": 2,
+    "proofs": 12,
+    "calls": 616,
+    "seconds": 339.6
+   },
+   {
+    "setting": 3,
+    "proofs": 15,
+    "calls": 915,
+    "seconds": 575.8
+   },
+   {
+    "setting": 4,
+    "proofs": 16,
+    "calls": 1211,
+    "seconds": 699.8
+   },
+   {
+    "setting": 6,
+    "proofs": 17,
+    "calls": 1800,
+    "seconds": 915.3
+   },
+   {
+    "setting": 8,
+    "proofs": 18,
+    "calls": 2388,
+    "seconds": 1174.5
+   },
+   {
+    "setting": 12,
+    "proofs": 20,
+    "calls": 3559,
+    "seconds": 1688.5
+   },
+   {
+    "setting": 16,
+    "proofs": 21,
+    "calls": 4722,
+    "seconds": 2114.8
+   },
+   {
+    "setting": 24,
+    "proofs": 23,
+    "calls": 7038,
+    "seconds": 3379.3
+   },
+   {
+    "setting": 32,
+    "proofs": 24,
+    "calls": 9342,
+    "seconds": 4422.3
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13922,
+    "seconds": 7020.2
+   },
+   {
+    "setting": 64,
+    "proofs": 27,
+    "calls": 18483,
+    "seconds": 9105.1
+   },
+   {
+    "setting": 96,
+    "proofs": 28,
+    "calls": 27543,
+    "seconds": 13456.7
+   },
+   {
+    "setting": 128,
+    "proofs": 28,
+    "calls": 36599,
+    "seconds": 17758.4
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54663,
+    "seconds": 26062.8
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72711,
+    "seconds": 34990.7
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 108807,
+    "seconds": 52427.1
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 144903,
+    "seconds": 68607.1
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 217095,
+    "seconds": 102700.7
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 289287,
+    "seconds": 136042.9
+   }
+  ],
+  "luby_learned": [
+   {
+    "setting": 1,
+    "proofs": 4,
+    "calls": 311,
+    "seconds": 52.0
+   },
+   {
+    "setting": 2,
+    "proofs": 12,
+    "calls": 618,
+    "seconds": 139.5
+   },
+   {
+    "setting": 3,
+    "proofs": 13,
+    "calls": 917,
+    "seconds": 235.8
+   },
+   {
+    "setting": 4,
+    "proofs": 13,
+    "calls": 1215,
+    "seconds": 335.1
+   },
+   {
+    "setting": 6,
+    "proofs": 14,
+    "calls": 1810,
+    "seconds": 499.2
+   },
+   {
+    "setting": 8,
+    "proofs": 15,
+    "calls": 2404,
+    "seconds": 705.5
+   },
+   {
+    "setting": 12,
+    "proofs": 16,
+    "calls": 3588,
+    "seconds": 1020.1
+   },
+   {
+    "setting": 16,
+    "proofs": 20,
+    "calls": 4759,
+    "seconds": 1460.1
+   },
+   {
+    "setting": 24,
+    "proofs": 21,
+    "calls": 7084,
+    "seconds": 2027.4
+   },
+   {
+    "setting": 32,
+    "proofs": 21,
+    "calls": 9404,
+    "seconds": 2562.8
+   },
+   {
+    "setting": 48,
+    "proofs": 24,
+    "calls": 14023,
+    "seconds": 3699.7
+   },
+   {
+    "setting": 64,
+    "proofs": 24,
+    "calls": 18615,
+    "seconds": 4891.5
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27781,
+    "seconds": 6993.2
+   },
+   {
+    "setting": 128,
+    "proofs": 26,
+    "calls": 36922,
+    "seconds": 9480.2
+   },
+   {
+    "setting": 192,
+    "proofs": 26,
+    "calls": 55162,
+    "seconds": 14577.3
+   },
+   {
+    "setting": 256,
+    "proofs": 27,
+    "calls": 73402,
+    "seconds": 19392.5
+   },
+   {
+    "setting": 384,
+    "proofs": 27,
+    "calls": 109754,
+    "seconds": 28937.1
+   },
+   {
+    "setting": 512,
+    "proofs": 27,
+    "calls": 146106,
+    "seconds": 38626.7
+   },
+   {
+    "setting": 768,
+    "proofs": 27,
+    "calls": 218810,
+    "seconds": 57932.0
+   },
+   {
+    "setting": 1024,
+    "proofs": 27,
+    "calls": 291514,
+    "seconds": 76914.8
+   }
+  ],
+  "lts_mem_k4_l0.25": [
+   {
+    "setting": 1,
+    "proofs": 17,
+    "calls": 311,
+    "seconds": 409.3
+   },
+   {
+    "setting": 2,
+    "proofs": 22,
+    "calls": 605,
+    "seconds": 628.0
+   },
+   {
+    "setting": 3,
+    "proofs": 22,
+    "calls": 894,
+    "seconds": 855.1
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1183,
+    "seconds": 954.1
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1759,
+    "seconds": 1029.3
+   },
+   {
+    "setting": 8,
+    "proofs": 24,
+    "calls": 2333,
+    "seconds": 1037.6
+   },
+   {
+    "setting": 12,
+    "proofs": 24,
+    "calls": 3481,
+    "seconds": 1069.6
+   },
+   {
+    "setting": 16,
+    "proofs": 24,
+    "calls": 4629,
+    "seconds": 1090.7
+   },
+   {
+    "setting": 24,
+    "proofs": 24,
+    "calls": 6925,
+    "seconds": 1157.3
+   },
+   {
+    "setting": 32,
+    "proofs": 25,
+    "calls": 9218,
+    "seconds": 1214.4
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13794,
+    "seconds": 1345.9
+   },
+   {
+    "setting": 64,
+    "proofs": 25,
+    "calls": 18370,
+    "seconds": 1537.1
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27522,
+    "seconds": 1868.3
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36575,
+    "seconds": 7509.0
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54623,
+    "seconds": 9263.9
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72497,
+    "seconds": 11397.5
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104990,
+    "seconds": 13404.5
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131908,
+    "seconds": 14165.4
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172922,
+    "seconds": 15163.1
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198130,
+    "seconds": 15968.0
+   }
+  ],
+  "lts_mem_k4_l0.5": [
+   {
+    "setting": 1,
+    "proofs": 17,
+    "calls": 311,
+    "seconds": 409.3
+   },
+   {
+    "setting": 2,
+    "proofs": 22,
+    "calls": 605,
+    "seconds": 628.0
+   },
+   {
+    "setting": 3,
+    "proofs": 22,
+    "calls": 894,
+    "seconds": 855.2
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1183,
+    "seconds": 955.5
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1759,
+    "seconds": 1134.9
+   },
+   {
+    "setting": 8,
+    "proofs": 24,
+    "calls": 2333,
+    "seconds": 1217.3
+   },
+   {
+    "setting": 12,
+    "proofs": 24,
+    "calls": 3481,
+    "seconds": 1258.7
+   },
+   {
+    "setting": 16,
+    "proofs": 24,
+    "calls": 4629,
+    "seconds": 1275.7
+   },
+   {
+    "setting": 24,
+    "proofs": 24,
+    "calls": 6925,
+    "seconds": 1346.8
+   },
+   {
+    "setting": 32,
+    "proofs": 25,
+    "calls": 9218,
+    "seconds": 1394.1
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13794,
+    "seconds": 1524.9
+   },
+   {
+    "setting": 64,
+    "proofs": 25,
+    "calls": 18370,
+    "seconds": 1726.4
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27522,
+    "seconds": 2057.7
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36575,
+    "seconds": 7509.0
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54623,
+    "seconds": 9263.9
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72497,
+    "seconds": 11397.5
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104990,
+    "seconds": 13404.5
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131908,
+    "seconds": 14165.4
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172922,
+    "seconds": 15163.1
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198130,
+    "seconds": 15968.0
+   }
+  ],
+  "lts_mem_k4_l0.75": [
+   {
+    "setting": 1,
+    "proofs": 17,
+    "calls": 311,
+    "seconds": 409.3
+   },
+   {
+    "setting": 2,
+    "proofs": 22,
+    "calls": 605,
+    "seconds": 628.0
+   },
+   {
+    "setting": 3,
+    "proofs": 22,
+    "calls": 894,
+    "seconds": 848.7
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1183,
+    "seconds": 953.8
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1759,
+    "seconds": 1196.0
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2333,
+    "seconds": 1309.4
+   },
+   {
+    "setting": 12,
+    "proofs": 27,
+    "calls": 3473,
+    "seconds": 1432.6
+   },
+   {
+    "setting": 16,
+    "proofs": 27,
+    "calls": 4609,
+    "seconds": 1452.7
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6881,
+    "seconds": 1523.7
+   },
+   {
+    "setting": 32,
+    "proofs": 28,
+    "calls": 9150,
+    "seconds": 1569.0
+   },
+   {
+    "setting": 48,
+    "proofs": 28,
+    "calls": 13678,
+    "seconds": 1699.8
+   },
+   {
+    "setting": 64,
+    "proofs": 28,
+    "calls": 18206,
+    "seconds": 1898.8
+   },
+   {
+    "setting": 96,
+    "proofs": 28,
+    "calls": 27262,
+    "seconds": 2230.5
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36292,
+    "seconds": 7504.1
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54340,
+    "seconds": 9259.0
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72214,
+    "seconds": 11392.5
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104707,
+    "seconds": 13398.8
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131625,
+    "seconds": 14158.1
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172639,
+    "seconds": 15157.8
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197847,
+    "seconds": 15962.6
+   }
+  ],
+  "lts_mem_k4_l0.9": [
+   {
+    "setting": 1,
+    "proofs": 17,
+    "calls": 311,
+    "seconds": 409.3
+   },
+   {
+    "setting": 2,
+    "proofs": 22,
+    "calls": 605,
+    "seconds": 628.5
+   },
+   {
+    "setting": 3,
+    "proofs": 22,
+    "calls": 894,
+    "seconds": 848.7
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1183,
+    "seconds": 953.8
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1759,
+    "seconds": 1196.0
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2333,
+    "seconds": 1309.4
+   },
+   {
+    "setting": 12,
+    "proofs": 27,
+    "calls": 3473,
+    "seconds": 1432.6
+   },
+   {
+    "setting": 16,
+    "proofs": 27,
+    "calls": 4609,
+    "seconds": 1452.8
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6881,
+    "seconds": 1523.7
+   },
+   {
+    "setting": 32,
+    "proofs": 28,
+    "calls": 9150,
+    "seconds": 1569.1
+   },
+   {
+    "setting": 48,
+    "proofs": 28,
+    "calls": 13678,
+    "seconds": 1699.9
+   },
+   {
+    "setting": 64,
+    "proofs": 28,
+    "calls": 18206,
+    "seconds": 1898.7
+   },
+   {
+    "setting": 96,
+    "proofs": 28,
+    "calls": 27262,
+    "seconds": 2230.6
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36292,
+    "seconds": 7504.1
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54340,
+    "seconds": 9259.0
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72214,
+    "seconds": 11392.5
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104707,
+    "seconds": 13398.8
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131625,
+    "seconds": 14158.1
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172639,
+    "seconds": 15157.8
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197847,
+    "seconds": 15962.6
+   }
+  ],
+  "lts_mem_k8_l0.25": [
+   {
+    "setting": 1,
+    "proofs": 20,
+    "calls": 311,
+    "seconds": 320.6
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 602,
+    "seconds": 800.9
+   },
+   {
+    "setting": 3,
+    "proofs": 24,
+    "calls": 890,
+    "seconds": 1009.5
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1177,
+    "seconds": 1122.9
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1751,
+    "seconds": 1244.1
+   },
+   {
+    "setting": 8,
+    "proofs": 24,
+    "calls": 2325,
+    "seconds": 1294.1
+   },
+   {
+    "setting": 12,
+    "proofs": 24,
+    "calls": 3473,
+    "seconds": 1310.7
+   },
+   {
+    "setting": 16,
+    "proofs": 24,
+    "calls": 4621,
+    "seconds": 1332.3
+   },
+   {
+    "setting": 24,
+    "proofs": 24,
+    "calls": 6917,
+    "seconds": 1389.3
+   },
+   {
+    "setting": 32,
+    "proofs": 25,
+    "calls": 9212,
+    "seconds": 1420.5
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13788,
+    "seconds": 1484.8
+   },
+   {
+    "setting": 64,
+    "proofs": 25,
+    "calls": 18364,
+    "seconds": 1610.5
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27516,
+    "seconds": 1855.8
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36567,
+    "seconds": 8363.6
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54615,
+    "seconds": 10593.3
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72489,
+    "seconds": 12294.9
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104982,
+    "seconds": 13964.9
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131900,
+    "seconds": 14816.8
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172914,
+    "seconds": 15592.6
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198122,
+    "seconds": 16233.7
+   }
+  ],
+  "lts_mem_k8_l0.5": [
+   {
+    "setting": 1,
+    "proofs": 20,
+    "calls": 311,
+    "seconds": 320.6
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 602,
+    "seconds": 801.4
+   },
+   {
+    "setting": 3,
+    "proofs": 24,
+    "calls": 890,
+    "seconds": 1009.5
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1177,
+    "seconds": 1124.0
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1751,
+    "seconds": 1272.0
+   },
+   {
+    "setting": 8,
+    "proofs": 24,
+    "calls": 2325,
+    "seconds": 1386.2
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3471,
+    "seconds": 1511.5
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4615,
+    "seconds": 1526.3
+   },
+   {
+    "setting": 24,
+    "proofs": 25,
+    "calls": 6903,
+    "seconds": 1588.9
+   },
+   {
+    "setting": 32,
+    "proofs": 26,
+    "calls": 9190,
+    "seconds": 1621.3
+   },
+   {
+    "setting": 48,
+    "proofs": 26,
+    "calls": 13750,
+    "seconds": 1682.1
+   },
+   {
+    "setting": 64,
+    "proofs": 26,
+    "calls": 18310,
+    "seconds": 1811.1
+   },
+   {
+    "setting": 96,
+    "proofs": 26,
+    "calls": 27430,
+    "seconds": 2054.3
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36475,
+    "seconds": 8219.7
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54523,
+    "seconds": 10593.7
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72397,
+    "seconds": 12293.1
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104890,
+    "seconds": 13963.1
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131808,
+    "seconds": 14815.0
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172822,
+    "seconds": 15590.7
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198030,
+    "seconds": 16231.9
+   }
+  ],
+  "lts_mem_k8_l0.75": [
+   {
+    "setting": 1,
+    "proofs": 20,
+    "calls": 311,
+    "seconds": 320.6
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 602,
+    "seconds": 801.5
+   },
+   {
+    "setting": 3,
+    "proofs": 24,
+    "calls": 890,
+    "seconds": 1010.1
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1177,
+    "seconds": 1130.9
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1751,
+    "seconds": 1278.3
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2325,
+    "seconds": 1441.6
+   },
+   {
+    "setting": 12,
+    "proofs": 26,
+    "calls": 3467,
+    "seconds": 2029.7
+   },
+   {
+    "setting": 16,
+    "proofs": 27,
+    "calls": 4604,
+    "seconds": 2106.9
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6876,
+    "seconds": 2234.9
+   },
+   {
+    "setting": 32,
+    "proofs": 28,
+    "calls": 9147,
+    "seconds": 2269.8
+   },
+   {
+    "setting": 48,
+    "proofs": 28,
+    "calls": 13675,
+    "seconds": 2330.1
+   },
+   {
+    "setting": 64,
+    "proofs": 28,
+    "calls": 18203,
+    "seconds": 2454.4
+   },
+   {
+    "setting": 96,
+    "proofs": 28,
+    "calls": 27259,
+    "seconds": 2702.9
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36291,
+    "seconds": 8218.5
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54339,
+    "seconds": 10592.5
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72213,
+    "seconds": 12291.6
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104706,
+    "seconds": 13961.2
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131624,
+    "seconds": 14812.9
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172638,
+    "seconds": 15589.0
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197846,
+    "seconds": 16230.2
+   }
+  ],
+  "lts_mem_k8_l0.9": [
+   {
+    "setting": 1,
+    "proofs": 20,
+    "calls": 311,
+    "seconds": 320.6
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 602,
+    "seconds": 801.5
+   },
+   {
+    "setting": 3,
+    "proofs": 24,
+    "calls": 890,
+    "seconds": 976.9
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1177,
+    "seconds": 1128.5
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1751,
+    "seconds": 1279.3
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2325,
+    "seconds": 1441.8
+   },
+   {
+    "setting": 12,
+    "proofs": 26,
+    "calls": 3467,
+    "seconds": 2041.9
+   },
+   {
+    "setting": 16,
+    "proofs": 27,
+    "calls": 4604,
+    "seconds": 2146.2
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6876,
+    "seconds": 2376.1
+   },
+   {
+    "setting": 32,
+    "proofs": 28,
+    "calls": 9147,
+    "seconds": 2412.7
+   },
+   {
+    "setting": 48,
+    "proofs": 28,
+    "calls": 13675,
+    "seconds": 2473.6
+   },
+   {
+    "setting": 64,
+    "proofs": 28,
+    "calls": 18203,
+    "seconds": 2600.5
+   },
+   {
+    "setting": 96,
+    "proofs": 28,
+    "calls": 27259,
+    "seconds": 2848.8
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36291,
+    "seconds": 8218.7
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54339,
+    "seconds": 10592.8
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72213,
+    "seconds": 12291.9
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104706,
+    "seconds": 13961.1
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131624,
+    "seconds": 14813.2
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172638,
+    "seconds": 15587.5
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197846,
+    "seconds": 16230.2
+   }
+  ],
+  "lts_mem_k16_l0.25": [
+   {
+    "setting": 1,
+    "proofs": 23,
+    "calls": 311,
+    "seconds": 226.3
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 599,
+    "seconds": 648.7
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 887,
+    "seconds": 1335.4
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1175,
+    "seconds": 1377.7
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1495.3
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2324,
+    "seconds": 1543.3
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3468,
+    "seconds": 1571.5
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4612,
+    "seconds": 1585.2
+   },
+   {
+    "setting": 24,
+    "proofs": 25,
+    "calls": 6900,
+    "seconds": 1615.7
+   },
+   {
+    "setting": 32,
+    "proofs": 25,
+    "calls": 9188,
+    "seconds": 1641.4
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13764,
+    "seconds": 1699.2
+   },
+   {
+    "setting": 64,
+    "proofs": 25,
+    "calls": 18340,
+    "seconds": 1755.9
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27492,
+    "seconds": 1870.6
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36542,
+    "seconds": 7869.2
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54590,
+    "seconds": 11613.4
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72464,
+    "seconds": 13397.4
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104957,
+    "seconds": 14554.8
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131875,
+    "seconds": 15378.3
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172889,
+    "seconds": 15933.0
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198097,
+    "seconds": 16379.4
+   }
+  ],
+  "lts_mem_k16_l0.5": [
+   {
+    "setting": 1,
+    "proofs": 23,
+    "calls": 311,
+    "seconds": 226.3
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 599,
+    "seconds": 649.0
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 887,
+    "seconds": 1332.3
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1175,
+    "seconds": 1378.1
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1496.4
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2324,
+    "seconds": 1518.8
+   },
+   {
+    "setting": 12,
+    "proofs": 26,
+    "calls": 3468,
+    "seconds": 1738.1
+   },
+   {
+    "setting": 16,
+    "proofs": 26,
+    "calls": 4608,
+    "seconds": 1836.3
+   },
+   {
+    "setting": 24,
+    "proofs": 26,
+    "calls": 6888,
+    "seconds": 1866.2
+   },
+   {
+    "setting": 32,
+    "proofs": 26,
+    "calls": 9168,
+    "seconds": 1892.8
+   },
+   {
+    "setting": 48,
+    "proofs": 26,
+    "calls": 13728,
+    "seconds": 1950.3
+   },
+   {
+    "setting": 64,
+    "proofs": 26,
+    "calls": 18288,
+    "seconds": 2006.3
+   },
+   {
+    "setting": 96,
+    "proofs": 26,
+    "calls": 27408,
+    "seconds": 2120.4
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36450,
+    "seconds": 7364.7
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54498,
+    "seconds": 11662.7
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72372,
+    "seconds": 13394.4
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104865,
+    "seconds": 14552.9
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131783,
+    "seconds": 15376.5
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172797,
+    "seconds": 15931.1
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198005,
+    "seconds": 16377.6
+   }
+  ],
+  "lts_mem_k16_l0.75": [
+   {
+    "setting": 1,
+    "proofs": 23,
+    "calls": 311,
+    "seconds": 226.3
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 599,
+    "seconds": 649.2
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 887,
+    "seconds": 1332.3
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1175,
+    "seconds": 1376.5
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1498.7
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2324,
+    "seconds": 1527.4
+   },
+   {
+    "setting": 12,
+    "proofs": 26,
+    "calls": 3468,
+    "seconds": 1779.2
+   },
+   {
+    "setting": 16,
+    "proofs": 27,
+    "calls": 4607,
+    "seconds": 2091.5
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6879,
+    "seconds": 2347.8
+   },
+   {
+    "setting": 32,
+    "proofs": 27,
+    "calls": 9151,
+    "seconds": 2384.0
+   },
+   {
+    "setting": 48,
+    "proofs": 27,
+    "calls": 13695,
+    "seconds": 2440.0
+   },
+   {
+    "setting": 64,
+    "proofs": 27,
+    "calls": 18239,
+    "seconds": 2499.4
+   },
+   {
+    "setting": 96,
+    "proofs": 27,
+    "calls": 27327,
+    "seconds": 2613.4
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36362,
+    "seconds": 7009.6
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54410,
+    "seconds": 11671.3
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72284,
+    "seconds": 13392.7
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104777,
+    "seconds": 14552.2
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131695,
+    "seconds": 15375.7
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172709,
+    "seconds": 15930.3
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197917,
+    "seconds": 16376.8
+   }
+  ],
+  "lts_mem_k16_l0.9": [
+   {
+    "setting": 1,
+    "proofs": 23,
+    "calls": 311,
+    "seconds": 226.3
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 599,
+    "seconds": 649.2
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 887,
+    "seconds": 1332.3
+   },
+   {
+    "setting": 4,
+    "proofs": 23,
+    "calls": 1175,
+    "seconds": 1376.8
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1499.5
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2324,
+    "seconds": 1555.4
+   },
+   {
+    "setting": 12,
+    "proofs": 27,
+    "calls": 3468,
+    "seconds": 1834.6
+   },
+   {
+    "setting": 16,
+    "proofs": 29,
+    "calls": 4602,
+    "seconds": 2285.4
+   },
+   {
+    "setting": 24,
+    "proofs": 29,
+    "calls": 6858,
+    "seconds": 3017.7
+   },
+   {
+    "setting": 32,
+    "proofs": 29,
+    "calls": 9114,
+    "seconds": 3230.7
+   },
+   {
+    "setting": 48,
+    "proofs": 29,
+    "calls": 13626,
+    "seconds": 3351.1
+   },
+   {
+    "setting": 64,
+    "proofs": 29,
+    "calls": 18138,
+    "seconds": 3409.0
+   },
+   {
+    "setting": 96,
+    "proofs": 29,
+    "calls": 27162,
+    "seconds": 3521.1
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36186,
+    "seconds": 7033.4
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54234,
+    "seconds": 11695.7
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72108,
+    "seconds": 13391.2
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104601,
+    "seconds": 14550.4
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131519,
+    "seconds": 15373.8
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172533,
+    "seconds": 15928.8
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197741,
+    "seconds": 16375.2
+   }
+  ],
+  "lts_mem_k32_l0.25": [
+   {
+    "setting": 1,
+    "proofs": 22,
+    "calls": 311,
+    "seconds": 212.9
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 600,
+    "seconds": 747.9
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 888,
+    "seconds": 1341.5
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1176,
+    "seconds": 1439.1
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1486.1
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2323,
+    "seconds": 1540.2
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3467,
+    "seconds": 1591.5
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4611,
+    "seconds": 1609.1
+   },
+   {
+    "setting": 24,
+    "proofs": 25,
+    "calls": 6899,
+    "seconds": 1652.0
+   },
+   {
+    "setting": 32,
+    "proofs": 25,
+    "calls": 9187,
+    "seconds": 1680.0
+   },
+   {
+    "setting": 48,
+    "proofs": 25,
+    "calls": 13763,
+    "seconds": 1724.4
+   },
+   {
+    "setting": 64,
+    "proofs": 25,
+    "calls": 18339,
+    "seconds": 1773.4
+   },
+   {
+    "setting": 96,
+    "proofs": 25,
+    "calls": 27491,
+    "seconds": 1872.7
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36543,
+    "seconds": 8320.6
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54591,
+    "seconds": 10433.5
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72465,
+    "seconds": 13096.0
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104958,
+    "seconds": 14660.6
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131876,
+    "seconds": 15615.7
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172890,
+    "seconds": 16119.3
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198098,
+    "seconds": 16477.7
+   }
+  ],
+  "lts_mem_k32_l0.5": [
+   {
+    "setting": 1,
+    "proofs": 22,
+    "calls": 311,
+    "seconds": 212.9
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 600,
+    "seconds": 747.9
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 888,
+    "seconds": 1341.5
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1176,
+    "seconds": 1440.3
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1485.4
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2323,
+    "seconds": 1543.8
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3467,
+    "seconds": 1614.9
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4611,
+    "seconds": 1678.7
+   },
+   {
+    "setting": 24,
+    "proofs": 26,
+    "calls": 6893,
+    "seconds": 2011.7
+   },
+   {
+    "setting": 32,
+    "proofs": 26,
+    "calls": 9173,
+    "seconds": 2039.5
+   },
+   {
+    "setting": 48,
+    "proofs": 26,
+    "calls": 13733,
+    "seconds": 2084.8
+   },
+   {
+    "setting": 64,
+    "proofs": 26,
+    "calls": 18293,
+    "seconds": 2133.1
+   },
+   {
+    "setting": 96,
+    "proofs": 26,
+    "calls": 27413,
+    "seconds": 2232.0
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36459,
+    "seconds": 8102.8
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54507,
+    "seconds": 10603.5
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72381,
+    "seconds": 13001.0
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104874,
+    "seconds": 14659.2
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131792,
+    "seconds": 15614.1
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172806,
+    "seconds": 16117.7
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 198014,
+    "seconds": 16476.0
+   }
+  ],
+  "lts_mem_k32_l0.75": [
+   {
+    "setting": 1,
+    "proofs": 22,
+    "calls": 311,
+    "seconds": 212.9
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 600,
+    "seconds": 747.9
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 888,
+    "seconds": 1341.8
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1176,
+    "seconds": 1441.4
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1497.1
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2323,
+    "seconds": 1532.4
+   },
+   {
+    "setting": 12,
+    "proofs": 25,
+    "calls": 3467,
+    "seconds": 1729.7
+   },
+   {
+    "setting": 16,
+    "proofs": 25,
+    "calls": 4611,
+    "seconds": 1810.2
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6887,
+    "seconds": 2249.9
+   },
+   {
+    "setting": 32,
+    "proofs": 27,
+    "calls": 9159,
+    "seconds": 2362.9
+   },
+   {
+    "setting": 48,
+    "proofs": 27,
+    "calls": 13703,
+    "seconds": 2409.4
+   },
+   {
+    "setting": 64,
+    "proofs": 27,
+    "calls": 18247,
+    "seconds": 2457.1
+   },
+   {
+    "setting": 96,
+    "proofs": 27,
+    "calls": 27335,
+    "seconds": 2556.5
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36370,
+    "seconds": 7835.2
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54418,
+    "seconds": 10784.2
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72292,
+    "seconds": 12557.3
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104785,
+    "seconds": 14658.6
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131703,
+    "seconds": 15613.1
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172717,
+    "seconds": 16116.7
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197925,
+    "seconds": 16475.1
+   }
+  ],
+  "lts_mem_k32_l0.9": [
+   {
+    "setting": 1,
+    "proofs": 22,
+    "calls": 311,
+    "seconds": 212.9
+   },
+   {
+    "setting": 2,
+    "proofs": 23,
+    "calls": 600,
+    "seconds": 747.9
+   },
+   {
+    "setting": 3,
+    "proofs": 23,
+    "calls": 888,
+    "seconds": 1341.5
+   },
+   {
+    "setting": 4,
+    "proofs": 24,
+    "calls": 1176,
+    "seconds": 1442.1
+   },
+   {
+    "setting": 6,
+    "proofs": 24,
+    "calls": 1750,
+    "seconds": 1516.4
+   },
+   {
+    "setting": 8,
+    "proofs": 25,
+    "calls": 2323,
+    "seconds": 1556.4
+   },
+   {
+    "setting": 12,
+    "proofs": 26,
+    "calls": 3467,
+    "seconds": 1849.2
+   },
+   {
+    "setting": 16,
+    "proofs": 26,
+    "calls": 4607,
+    "seconds": 2094.3
+   },
+   {
+    "setting": 24,
+    "proofs": 27,
+    "calls": 6881,
+    "seconds": 2883.9
+   },
+   {
+    "setting": 32,
+    "proofs": 27,
+    "calls": 9153,
+    "seconds": 3199.6
+   },
+   {
+    "setting": 48,
+    "proofs": 27,
+    "calls": 13697,
+    "seconds": 3575.0
+   },
+   {
+    "setting": 64,
+    "proofs": 27,
+    "calls": 18241,
+    "seconds": 3668.8
+   },
+   {
+    "setting": 96,
+    "proofs": 27,
+    "calls": 27329,
+    "seconds": 3766.5
+   },
+   {
+    "setting": 128,
+    "proofs": 29,
+    "calls": 36364,
+    "seconds": 7235.4
+   },
+   {
+    "setting": 192,
+    "proofs": 29,
+    "calls": 54412,
+    "seconds": 10707.1
+   },
+   {
+    "setting": 256,
+    "proofs": 29,
+    "calls": 72286,
+    "seconds": 12546.7
+   },
+   {
+    "setting": 384,
+    "proofs": 29,
+    "calls": 104779,
+    "seconds": 14657.5
+   },
+   {
+    "setting": 512,
+    "proofs": 29,
+    "calls": 131697,
+    "seconds": 15613.0
+   },
+   {
+    "setting": 768,
+    "proofs": 29,
+    "calls": 172711,
+    "seconds": 16116.5
+   },
+   {
+    "setting": 1024,
+    "proofs": 29,
+    "calls": 197919,
+    "seconds": 16474.9
+   }
+  ],
+  "lts_memory_stop": [
+   {
+    "setting": 1e-06,
+    "proofs": 29,
+    "calls": 198030,
+    "seconds": 16231.9
+   },
+   {
+    "setting": 1.4065582564613947e-06,
+    "proofs": 29,
+    "calls": 198030,
+    "seconds": 16231.9
+   },
+   {
+    "setting": 1.9784061288197184e-06,
+    "proofs": 29,
+    "calls": 197370,
+    "seconds": 16216.5
+   },
+   {
+    "setting": 2.7827434751252007e-06,
+    "proofs": 29,
+    "calls": 188625,
+    "seconds": 16076.7
+   },
+   {
+    "setting": 3.914090810551424e-06,
+    "proofs": 29,
+    "calls": 181276,
+    "seconds": 15746.6
+   },
+   {
+    "setting": 5.505396746120778e-06,
+    "proofs": 29,
+    "calls": 178365,
+    "seconds": 15017.5
+   },
+   {
+    "setting": 7.743661248351878e-06,
+    "proofs": 29,
+    "calls": 169717,
+    "seconds": 14464.4
+   },
+   {
+    "setting": 1.089191066410946e-05,
+    "proofs": 29,
+    "calls": 157285,
+    "seconds": 13138.0
+   },
+   {
+    "setting": 1.5320106873243076e-05,
+    "proofs": 29,
+    "calls": 152543,
+    "seconds": 11991.9
+   },
+   {
+    "setting": 2.1548622812431007e-05,
+    "proofs": 29,
+    "calls": 147817,
+    "seconds": 11333.9
+   },
+   {
+    "setting": 3.0309393332197193e-05,
+    "proofs": 29,
+    "calls": 145617,
+    "seconds": 10926.6
+   },
+   {
+    "setting": 4.26319274397379e-05,
+    "proofs": 29,
+    "calls": 144591,
+    "seconds": 10739.7
+   },
+   {
+    "setting": 5.996428952922644e-05,
+    "proofs": 29,
+    "calls": 127955,
+    "seconds": 10188.1
+   },
+   {
+    "setting": 8.4343266530175e-05,
+    "proofs": 29,
+    "calls": 118901,
+    "seconds": 9409.5
+   },
+   {
+    "setting": 0.00011863371791494153,
+    "proofs": 29,
+    "calls": 116496,
+    "seconds": 9041.5
+   },
+   {
+    "setting": 0.00016686523542797308,
+    "proofs": 26,
+    "calls": 16364,
+    "seconds": 4266.1
+   },
+   {
+    "setting": 0.00023470567460758993,
+    "proofs": 24,
+    "calls": 10013,
+    "seconds": 2842.6
+   },
+   {
+    "setting": 0.00033012720445764715,
+    "proofs": 24,
+    "calls": 6852,
+    "seconds": 2495.4
+   },
+   {
+    "setting": 0.0004643431451124225,
+    "proofs": 24,
+    "calls": 4600,
+    "seconds": 1947.9
+   },
+   {
+    "setting": 0.0006531256845891287,
+    "proofs": 23,
+    "calls": 2964,
+    "seconds": 1855.8
+   },
+   {
+    "setting": 0.0009186593241658396,
+    "proofs": 22,
+    "calls": 2281,
+    "seconds": 1052.3
+   },
+   {
+    "setting": 0.0012921478572807065,
+    "proofs": 22,
+    "calls": 1901,
+    "seconds": 996.8
+   },
+   {
+    "setting": 0.0018174812372270775,
+    "proofs": 21,
+    "calls": 1494,
+    "seconds": 923.1
+   },
+   {
+    "setting": 0.002556393240185417,
+    "proofs": 19,
+    "calls": 1324,
+    "seconds": 913.8
+   },
+   {
+    "setting": 0.003595716018744895,
+    "proofs": 18,
+    "calls": 1102,
+    "seconds": 498.0
+   },
+   {
+    "setting": 0.005057584054056122,
+    "proofs": 15,
+    "calls": 1008,
+    "seconds": 394.6
+   },
+   {
+    "setting": 0.007113786608980131,
+    "proofs": 14,
+    "calls": 895,
+    "seconds": 320.7
+   },
+   {
+    "setting": 0.010005955289565499,
+    "proofs": 11,
+    "calls": 486,
+    "seconds": 168.8
+   },
+   {
+    "setting": 0.014073959026321917,
+    "proofs": 8,
+    "calls": 434,
+    "seconds": 105.1
+   },
+   {
+    "setting": 0.019795843269572466,
+    "proofs": 8,
+    "calls": 360,
+    "seconds": 78.9
+   },
+   {
+    "setting": 0.027844006794432878,
+    "proofs": 7,
+    "calls": 275,
+    "seconds": 46.2
+   },
+   {
+    "setting": 0.03916421764967674,
+    "proofs": 7,
+    "calls": 181,
+    "seconds": 31.4
+   },
+   {
+    "setting": 0.05508675369300389,
+    "proofs": 7,
+    "calls": 118,
+    "seconds": 28.4
+   },
+   {
+    "setting": 0.07748272822854985,
+    "proofs": 7,
+    "calls": 85,
+    "seconds": 27.1
+   },
+   {
+    "setting": 0.10898397112302115,
+    "proofs": 5,
+    "calls": 68,
+    "seconds": 26.4
+   },
+   {
+    "setting": 0.1532923044050356,
+    "proofs": 3,
+    "calls": 46,
+    "seconds": 19.4
+   },
+   {
+    "setting": 0.21561455641289626,
+    "proofs": 0,
+    "calls": 36,
+    "seconds": 15.9
+   },
+   {
+    "setting": 0.30327443453582037,
+    "proofs": 0,
+    "calls": 32,
+    "seconds": 14.0
+   },
+   {
+    "setting": 0.42657315987001804,
+    "proofs": 0,
+    "calls": 16,
+    "seconds": 11.9
+   },
+   {
+    "setting": 0.6,
+    "proofs": 0,
+    "calls": 5,
+    "seconds": 9.4
+   }
+  ],
+  "pandora_calls": [
+   {
+    "setting": 1e-06,
+    "proofs": 29,
+    "calls": 228888,
+    "seconds": 16923.3
+   },
+   {
+    "setting": 1.4065582564613947e-06,
+    "proofs": 29,
+    "calls": 228888,
+    "seconds": 16923.3
+   },
+   {
+    "setting": 1.9784061288197184e-06,
+    "proofs": 29,
+    "calls": 224448,
+    "seconds": 16682.5
+   },
+   {
+    "setting": 2.7827434751252007e-06,
+    "proofs": 29,
+    "calls": 212571,
+    "seconds": 15812.8
+   },
+   {
+    "setting": 3.914090810551424e-06,
+    "proofs": 29,
+    "calls": 207370,
+    "seconds": 15517.7
+   },
+   {
+    "setting": 5.505396746120778e-06,
+    "proofs": 29,
+    "calls": 205642,
+    "seconds": 15472.8
+   },
+   {
+    "setting": 7.743661248351878e-06,
+    "proofs": 29,
+    "calls": 188166,
+    "seconds": 14711.8
+   },
+   {
+    "setting": 1.089191066410946e-05,
+    "proofs": 29,
+    "calls": 174222,
+    "seconds": 13474.6
+   },
+   {
+    "setting": 1.5320106873243076e-05,
+    "proofs": 29,
+    "calls": 167829,
+    "seconds": 12763.8
+   },
+   {
+    "setting": 2.1548622812431007e-05,
+    "proofs": 29,
+    "calls": 164774,
+    "seconds": 12332.2
+   },
+   {
+    "setting": 3.0309393332197193e-05,
+    "proofs": 29,
+    "calls": 163865,
+    "seconds": 11936.6
+   },
+   {
+    "setting": 4.26319274397379e-05,
+    "proofs": 29,
+    "calls": 163563,
+    "seconds": 11821.1
+   },
+   {
+    "setting": 5.996428952922644e-05,
+    "proofs": 29,
+    "calls": 137702,
+    "seconds": 11164.6
+   },
+   {
+    "setting": 8.4343266530175e-05,
+    "proofs": 29,
+    "calls": 134047,
+    "seconds": 10827.6
+   },
+   {
+    "setting": 0.00011863371791494153,
+    "proofs": 29,
+    "calls": 132773,
+    "seconds": 10323.1
+   },
+   {
+    "setting": 0.00016686523542797308,
+    "proofs": 27,
+    "calls": 17271,
+    "seconds": 5587.3
+   },
+   {
+    "setting": 0.00023470567460758993,
+    "proofs": 25,
+    "calls": 10579,
+    "seconds": 4439.2
+   },
+   {
+    "setting": 0.00033012720445764715,
+    "proofs": 25,
+    "calls": 7508,
+    "seconds": 3382.1
+   },
+   {
+    "setting": 0.0004643431451124225,
+    "proofs": 24,
+    "calls": 5515,
+    "seconds": 2741.8
+   },
+   {
+    "setting": 0.0006531256845891287,
+    "proofs": 23,
+    "calls": 3378,
+    "seconds": 1864.9
+   },
+   {
+    "setting": 0.0009186593241658396,
+    "proofs": 22,
+    "calls": 2783,
+    "seconds": 1548.9
+   },
+   {
+    "setting": 0.0012921478572807065,
+    "proofs": 22,
+    "calls": 2279,
+    "seconds": 1222.5
+   },
+   {
+    "setting": 0.0018174812372270775,
+    "proofs": 22,
+    "calls": 1772,
+    "seconds": 1063.8
+   },
+   {
+    "setting": 0.002556393240185417,
+    "proofs": 20,
+    "calls": 1476,
+    "seconds": 885.4
+   },
+   {
+    "setting": 0.003595716018744895,
+    "proofs": 18,
+    "calls": 1048,
+    "seconds": 801.7
+   },
+   {
+    "setting": 0.005057584054056122,
+    "proofs": 16,
+    "calls": 859,
+    "seconds": 727.8
+   },
+   {
+    "setting": 0.007113786608980131,
+    "proofs": 16,
+    "calls": 636,
+    "seconds": 622.5
+   },
+   {
+    "setting": 0.010005955289565499,
+    "proofs": 13,
+    "calls": 455,
+    "seconds": 470.3
+   },
+   {
+    "setting": 0.014073959026321917,
+    "proofs": 11,
+    "calls": 365,
+    "seconds": 463.3
+   },
+   {
+    "setting": 0.019795843269572466,
+    "proofs": 11,
+    "calls": 306,
+    "seconds": 426.9
+   },
+   {
+    "setting": 0.027844006794432878,
+    "proofs": 9,
+    "calls": 240,
+    "seconds": 277.4
+   },
+   {
+    "setting": 0.03916421764967674,
+    "proofs": 8,
+    "calls": 180,
+    "seconds": 200.7
+   },
+   {
+    "setting": 0.05508675369300389,
+    "proofs": 8,
+    "calls": 155,
+    "seconds": 121.0
+   },
+   {
+    "setting": 0.07748272822854985,
+    "proofs": 8,
+    "calls": 138,
+    "seconds": 53.8
+   },
+   {
+    "setting": 0.10898397112302115,
+    "proofs": 6,
+    "calls": 122,
+    "seconds": 40.8
+   },
+   {
+    "setting": 0.1532923044050356,
+    "proofs": 4,
+    "calls": 86,
+    "seconds": 20.7
+   },
+   {
+    "setting": 0.21561455641289626,
+    "proofs": 1,
+    "calls": 66,
+    "seconds": 16.6
+   },
+   {
+    "setting": 0.30327443453582037,
+    "proofs": 1,
+    "calls": 53,
+    "seconds": 14.1
+   },
+   {
+    "setting": 0.42657315987001804,
+    "proofs": 0,
+    "calls": 32,
+    "seconds": 12.5
+   },
+   {
+    "setting": 0.6,
+    "proofs": 0,
+    "calls": 11,
+    "seconds": 9.8
+   }
+  ],
+  "pandora_seconds": [
+   {
+    "setting": 1e-06,
+    "proofs": 27,
+    "calls": 232070,
+    "seconds": 12490.2
+   },
+   {
+    "setting": 1.4065582564613947e-06,
+    "proofs": 27,
+    "calls": 231909,
+    "seconds": 12306.0
+   },
+   {
+    "setting": 1.9784061288197184e-06,
+    "proofs": 26,
+    "calls": 230248,
+    "seconds": 12037.6
+   },
+   {
+    "setting": 2.7827434751252007e-06,
+    "proofs": 26,
+    "calls": 217675,
+    "seconds": 10987.6
+   },
+   {
+    "setting": 3.914090810551424e-06,
+    "proofs": 26,
+    "calls": 211781,
+    "seconds": 9925.7
+   },
+   {
+    "setting": 5.505396746120778e-06,
+    "proofs": 26,
+    "calls": 209019,
+    "seconds": 9625.7
+   },
+   {
+    "setting": 7.743661248351878e-06,
+    "proofs": 26,
+    "calls": 207815,
+    "seconds": 9276.2
+   },
+   {
+    "setting": 1.089191066410946e-05,
+    "proofs": 26,
+    "calls": 192703,
+    "seconds": 8538.5
+   },
+   {
+    "setting": 1.5320106873243076e-05,
+    "proofs": 26,
+    "calls": 176961,
+    "seconds": 7099.3
+   },
+   {
+    "setting": 2.1548622812431007e-05,
+    "proofs": 26,
+    "calls": 169884,
+    "seconds": 6521.6
+   },
+   {
+    "setting": 3.0309393332197193e-05,
+    "proofs": 25,
+    "calls": 166790,
+    "seconds": 6028.3
+   },
+   {
+    "setting": 4.26319274397379e-05,
+    "proofs": 25,
+    "calls": 165472,
+    "seconds": 5779.5
+   },
+   {
+    "setting": 5.996428952922644e-05,
+    "proofs": 25,
+    "calls": 138533,
+    "seconds": 4807.1
+   },
+   {
+    "setting": 8.4343266530175e-05,
+    "proofs": 23,
+    "calls": 134777,
+    "seconds": 4473.5
+   },
+   {
+    "setting": 0.00011863371791494153,
+    "proofs": 22,
+    "calls": 89342,
+    "seconds": 3483.5
+   },
+   {
+    "setting": 0.00016686523542797308,
+    "proofs": 22,
+    "calls": 71866,
+    "seconds": 2727.1
+   },
+   {
+    "setting": 0.00023470567460758993,
+    "proofs": 22,
+    "calls": 9149,
+    "seconds": 1444.6
+   },
+   {
+    "setting": 0.00033012720445764715,
+    "proofs": 21,
+    "calls": 6716,
+    "seconds": 1059.1
+   },
+   {
+    "setting": 0.0004643431451124225,
+    "proofs": 21,
+    "calls": 3992,
+    "seconds": 844.0
+   },
+   {
+    "setting": 0.0006531256845891287,
+    "proofs": 21,
+    "calls": 2970,
+    "seconds": 541.4
+   },
+   {
+    "setting": 0.0009186593241658396,
+    "proofs": 21,
+    "calls": 2339,
+    "seconds": 366.5
+   },
+   {
+    "setting": 0.0012921478572807065,
+    "proofs": 18,
+    "calls": 1826,
+    "seconds": 333.8
+   },
+   {
+    "setting": 0.0018174812372270775,
+    "proofs": 17,
+    "calls": 1456,
+    "seconds": 286.7
+   },
+   {
+    "setting": 0.002556393240185417,
+    "proofs": 16,
+    "calls": 1197,
+    "seconds": 251.4
+   },
+   {
+    "setting": 0.003595716018744895,
+    "proofs": 14,
+    "calls": 969,
+    "seconds": 238.3
+   },
+   {
+    "setting": 0.005057584054056122,
+    "proofs": 11,
+    "calls": 683,
+    "seconds": 207.5
+   },
+   {
+    "setting": 0.007113786608980131,
+    "proofs": 11,
+    "calls": 494,
+    "seconds": 180.0
+   },
+   {
+    "setting": 0.010005955289565499,
+    "proofs": 10,
+    "calls": 372,
+    "seconds": 79.5
+   },
+   {
+    "setting": 0.014073959026321917,
+    "proofs": 10,
+    "calls": 285,
+    "seconds": 54.3
+   },
+   {
+    "setting": 0.019795843269572466,
+    "proofs": 9,
+    "calls": 192,
+    "seconds": 46.3
+   },
+   {
+    "setting": 0.027844006794432878,
+    "proofs": 9,
+    "calls": 163,
+    "seconds": 42.2
+   },
+   {
+    "setting": 0.03916421764967674,
+    "proofs": 8,
+    "calls": 147,
+    "seconds": 39.6
+   },
+   {
+    "setting": 0.05508675369300389,
+    "proofs": 7,
+    "calls": 116,
+    "seconds": 25.1
+   },
+   {
+    "setting": 0.07748272822854985,
+    "proofs": 7,
+    "calls": 110,
+    "seconds": 23.8
+   },
+   {
+    "setting": 0.10898397112302115,
+    "proofs": 7,
+    "calls": 100,
+    "seconds": 20.9
+   },
+   {
+    "setting": 0.1532923044050356,
+    "proofs": 4,
+    "calls": 80,
+    "seconds": 16.6
+   },
+   {
+    "setting": 0.21561455641289626,
+    "proofs": 1,
+    "calls": 53,
+    "seconds": 13.0
+   },
+   {
+    "setting": 0.30327443453582037,
+    "proofs": 1,
+    "calls": 40,
+    "seconds": 11.3
+   },
+   {
+    "setting": 0.42657315987001804,
+    "proofs": 0,
+    "calls": 17,
+    "seconds": 8.5
+   },
+   {
+    "setting": 0.6,
+    "proofs": 0,
+    "calls": 5,
+    "seconds": 7.8
+   }
+  ],
+  "pandora_bayes": [
+   {
+    "setting": 1e-06,
+    "proofs": 29,
+    "calls": 223074,
+    "seconds": 16781.7
+   },
+   {
+    "setting": 1.9784061288197184e-06,
+    "proofs": 29,
+    "calls": 220788,
+    "seconds": 16697.0
+   },
+   {
+    "setting": 3.914090810551424e-06,
+    "proofs": 29,
+    "calls": 214713,
+    "seconds": 16205.8
+   },
+   {
+    "setting": 7.743661248351878e-06,
+    "proofs": 29,
+    "calls": 201456,
+    "seconds": 14427.2
+   },
+   {
+    "setting": 1.5320106873243076e-05,
+    "proofs": 29,
+    "calls": 185041,
+    "seconds": 13536.0
+   },
+   {
+    "setting": 3.0309393332197193e-05,
+    "proofs": 29,
+    "calls": 162868,
+    "seconds": 11349.9
+   },
+   {
+    "setting": 5.996428952922644e-05,
+    "proofs": 29,
+    "calls": 143935,
+    "seconds": 10030.1
+   },
+   {
+    "setting": 0.00011863371791494153,
+    "proofs": 29,
+    "calls": 103381,
+    "seconds": 8123.3
+   },
+   {
+    "setting": 0.00023470567460758993,
+    "proofs": 29,
+    "calls": 53014,
+    "seconds": 5695.9
+   },
+   {
+    "setting": 0.0004643431451124225,
+    "proofs": 28,
+    "calls": 20213,
+    "seconds": 4014.7
+   },
+   {
+    "setting": 0.0009186593241658396,
+    "proofs": 26,
+    "calls": 9016,
+    "seconds": 2782.4
+   },
+   {
+    "setting": 0.0018174812372270775,
+    "proofs": 26,
+    "calls": 4186,
+    "seconds": 2033.1
+   },
+   {
+    "setting": 0.003595716018744895,
+    "proofs": 25,
+    "calls": 1851,
+    "seconds": 1390.8
+   },
+   {
+    "setting": 0.007113786608980131,
+    "proofs": 22,
+    "calls": 960,
+    "seconds": 881.7
+   },
+   {
+    "setting": 0.014073959026321917,
+    "proofs": 22,
+    "calls": 577,
+    "seconds": 543.4
+   },
+   {
+    "setting": 0.027844006794432878,
+    "proofs": 19,
+    "calls": 372,
+    "seconds": 276.2
+   },
+   {
+    "setting": 0.05508675369300389,
+    "proofs": 15,
+    "calls": 218,
+    "seconds": 158.6
+   },
+   {
+    "setting": 0.10898397112302115,
+    "proofs": 9,
+    "calls": 112,
+    "seconds": 79.4
+   },
+   {
+    "setting": 0.21561455641289626,
+    "proofs": 8,
+    "calls": 71,
+    "seconds": 33.2
+   },
+   {
+    "setting": 0.42657315987001804,
+    "proofs": 0,
+    "calls": 16,
+    "seconds": 11.4
+   }
+  ],
+  "pandora_split": [
+   {
+    "setting": 1e-06,
+    "proofs": 27,
+    "calls": 62205,
+    "seconds": 11264.2
+   },
+   {
+    "setting": 1.4065582564613947e-06,
+    "proofs": 27,
+    "calls": 54394,
+    "seconds": 10571.2
+   },
+   {
+    "setting": 1.9784061288197184e-06,
+    "proofs": 27,
+    "calls": 47924,
+    "seconds": 9855.5
+   },
+   {
+    "setting": 2.7827434751252007e-06,
+    "proofs": 27,
+    "calls": 42295,
+    "seconds": 9386.5
+   },
+   {
+    "setting": 3.914090810551424e-06,
+    "proofs": 27,
+    "calls": 34230,
+    "seconds": 8889.4
+   },
+   {
+    "setting": 5.505396746120778e-06,
+    "proofs": 27,
+    "calls": 28898,
+    "seconds": 8436.5
+   },
+   {
+    "setting": 7.743661248351878e-06,
+    "proofs": 27,
+    "calls": 21523,
+    "seconds": 7900.7
+   },
+   {
+    "setting": 1.089191066410946e-05,
+    "proofs": 26,
+    "calls": 18344,
+    "seconds": 7307.4
+   },
+   {
+    "setting": 1.5320106873243076e-05,
+    "proofs": 26,
+    "calls": 15916,
+    "seconds": 6820.1
+   },
+   {
+    "setting": 2.1548622812431007e-05,
+    "proofs": 26,
+    "calls": 12628,
+    "seconds": 5920.3
+   },
+   {
+    "setting": 3.0309393332197193e-05,
+    "proofs": 25,
+    "calls": 10947,
+    "seconds": 5222.3
+   },
+   {
+    "setting": 4.26319274397379e-05,
+    "proofs": 24,
+    "calls": 9176,
+    "seconds": 4726.3
+   },
+   {
+    "setting": 5.996428952922644e-05,
+    "proofs": 24,
+    "calls": 7535,
+    "seconds": 4318.0
+   },
+   {
+    "setting": 8.4343266530175e-05,
+    "proofs": 24,
+    "calls": 6566,
+    "seconds": 4019.5
+   },
+   {
+    "setting": 0.00011863371791494153,
+    "proofs": 24,
+    "calls": 5218,
+    "seconds": 3619.0
+   },
+   {
+    "setting": 0.00016686523542797308,
+    "proofs": 23,
+    "calls": 3860,
+    "seconds": 2809.8
+   },
+   {
+    "setting": 0.00023470567460758993,
+    "proofs": 22,
+    "calls": 2969,
+    "seconds": 2274.1
+   },
+   {
+    "setting": 0.00033012720445764715,
+    "proofs": 19,
+    "calls": 2478,
+    "seconds": 1820.9
+   },
+   {
+    "setting": 0.0004643431451124225,
+    "proofs": 18,
+    "calls": 2166,
+    "seconds": 1454.0
+   },
+   {
+    "setting": 0.0006531256845891287,
+    "proofs": 17,
+    "calls": 1468,
+    "seconds": 1206.2
+   },
+   {
+    "setting": 0.0009186593241658396,
+    "proofs": 16,
+    "calls": 1200,
+    "seconds": 928.6
+   },
+   {
+    "setting": 0.0012921478572807065,
+    "proofs": 14,
+    "calls": 957,
+    "seconds": 654.6
+   },
+   {
+    "setting": 0.0018174812372270775,
+    "proofs": 12,
+    "calls": 790,
+    "seconds": 487.4
+   },
+   {
+    "setting": 0.002556393240185417,
+    "proofs": 11,
+    "calls": 590,
+    "seconds": 276.5
+   },
+   {
+    "setting": 0.003595716018744895,
+    "proofs": 7,
+    "calls": 466,
+    "seconds": 181.0
+   },
+   {
+    "setting": 0.005057584054056122,
+    "proofs": 7,
+    "calls": 346,
+    "seconds": 163.4
+   },
+   {
+    "setting": 0.007113786608980131,
+    "proofs": 7,
+    "calls": 289,
+    "seconds": 146.3
+   },
+   {
+    "setting": 0.010005955289565499,
+    "proofs": 6,
+    "calls": 177,
+    "seconds": 94.8
+   },
+   {
+    "setting": 0.014073959026321917,
+    "proofs": 6,
+    "calls": 131,
+    "seconds": 77.5
+   },
+   {
+    "setting": 0.019795843269572466,
+    "proofs": 5,
+    "calls": 108,
+    "seconds": 72.3
+   },
+   {
+    "setting": 0.027844006794432878,
+    "proofs": 4,
+    "calls": 74,
+    "seconds": 46.0
+   },
+   {
+    "setting": 0.03916421764967674,
+    "proofs": 3,
+    "calls": 56,
+    "seconds": 40.2
+   },
+   {
+    "setting": 0.05508675369300389,
+    "proofs": 3,
+    "calls": 35,
+    "seconds": 24.6
+   },
+   {
+    "setting": 0.07748272822854985,
+    "proofs": 2,
+    "calls": 24,
+    "seconds": 15.1
+   },
+   {
+    "setting": 0.10898397112302115,
+    "proofs": 2,
+    "calls": 20,
+    "seconds": 13.9
+   },
+   {
+    "setting": 0.1532923044050356,
+    "proofs": 1,
+    "calls": 17,
+    "seconds": 13.0
+   },
+   {
+    "setting": 0.21561455641289626,
+    "proofs": 1,
+    "calls": 11,
+    "seconds": 10.8
+   },
+   {
+    "setting": 0.30327443453582037,
+    "proofs": 1,
+    "calls": 6,
+    "seconds": 9.8
+   },
+   {
+    "setting": 0.42657315987001804,
+    "proofs": 0,
+    "calls": 2,
+    "seconds": 6.4
+   },
+   {
+    "setting": 0.6,
+    "proofs": 0,
+    "calls": 1,
+    "seconds": 4.9
+   }
+  ],
+  "lts_memory_theorem_stop": [
+   {
+    "setting": 1e-05,
+    "proofs": 29,
+    "calls": 120272,
+    "seconds": 14489.0
+   },
+   {
+    "setting": 1.333521432163324e-05,
+    "proofs": 29,
+    "calls": 114877,
+    "seconds": 13993.6
+   },
+   {
+    "setting": 1.778279410038923e-05,
+    "proofs": 29,
+    "calls": 106971,
+    "seconds": 13457.3
+   },
+   {
+    "setting": 2.3713737056616554e-05,
+    "proofs": 29,
+    "calls": 98452,
+    "seconds": 12355.5
+   },
+   {
+    "setting": 3.1622776601683795e-05,
+    "proofs": 29,
+    "calls": 89354,
+    "seconds": 11288.8
+   },
+   {
+    "setting": 4.216965034285822e-05,
+    "proofs": 29,
+    "calls": 78128,
+    "seconds": 10644.6
+   },
+   {
+    "setting": 5.623413251903491e-05,
+    "proofs": 29,
+    "calls": 68315,
+    "seconds": 9912.6
+   },
+   {
+    "setting": 7.498942093324559e-05,
+    "proofs": 29,
+    "calls": 57756,
+    "seconds": 9126.3
+   },
+   {
+    "setting": 0.0001,
+    "proofs": 29,
+    "calls": 44045,
+    "seconds": 7981.4
+   },
+   {
+    "setting": 0.0001333521432163324,
+    "proofs": 29,
+    "calls": 36198,
+    "seconds": 6991.2
+   },
+   {
+    "setting": 0.00017782794100389227,
+    "proofs": 29,
+    "calls": 27043,
+    "seconds": 5377.2
+   },
+   {
+    "setting": 0.00023713737056616554,
+    "proofs": 29,
+    "calls": 20251,
+    "seconds": 4524.6
+   },
+   {
+    "setting": 0.00031622776601683794,
+    "proofs": 29,
+    "calls": 15057,
+    "seconds": 3362.6
+   },
+   {
+    "setting": 0.00042169650342858224,
+    "proofs": 28,
+    "calls": 11637,
+    "seconds": 2846.5
+   },
+   {
+    "setting": 0.0005623413251903491,
+    "proofs": 28,
+    "calls": 7919,
+    "seconds": 2274.6
+   },
+   {
+    "setting": 0.0007498942093324559,
+    "proofs": 25,
+    "calls": 5439,
+    "seconds": 1863.6
+   },
+   {
+    "setting": 0.001,
+    "proofs": 25,
+    "calls": 3310,
+    "seconds": 1355.8
+   },
+   {
+    "setting": 0.001333521432163324,
+    "proofs": 25,
+    "calls": 2504,
+    "seconds": 1232.6
+   },
+   {
+    "setting": 0.0017782794100389228,
+    "proofs": 23,
+    "calls": 1838,
+    "seconds": 1105.4
+   },
+   {
+    "setting": 0.0023713737056616554,
+    "proofs": 23,
+    "calls": 1418,
+    "seconds": 966.9
+   },
+   {
+    "setting": 0.0031622776601683794,
+    "proofs": 23,
+    "calls": 1139,
+    "seconds": 949.8
+   },
+   {
+    "setting": 0.004216965034285823,
+    "proofs": 23,
+    "calls": 895,
+    "seconds": 866.2
+   },
+   {
+    "setting": 0.005623413251903491,
+    "proofs": 22,
+    "calls": 719,
+    "seconds": 698.6
+   },
+   {
+    "setting": 0.007498942093324558,
+    "proofs": 22,
+    "calls": 551,
+    "seconds": 613.9
+   },
+   {
+    "setting": 0.01,
+    "proofs": 21,
+    "calls": 419,
+    "seconds": 497.6
+   },
+   {
+    "setting": 0.01333521432163324,
+    "proofs": 21,
+    "calls": 344,
+    "seconds": 451.5
+   },
+   {
+    "setting": 0.01778279410038923,
+    "proofs": 18,
+    "calls": 261,
+    "seconds": 274.7
+   },
+   {
+    "setting": 0.023713737056616554,
+    "proofs": 16,
+    "calls": 202,
+    "seconds": 164.2
+   },
+   {
+    "setting": 0.03162277660168379,
+    "proofs": 11,
+    "calls": 139,
+    "seconds": 89.7
+   },
+   {
+    "setting": 0.042169650342858224,
+    "proofs": 8,
+    "calls": 94,
+    "seconds": 48.8
+   },
+   {
+    "setting": 0.05623413251903491,
+    "proofs": 3,
+    "calls": 46,
+    "seconds": 39.1
+   },
+   {
+    "setting": 0.07498942093324558,
+    "proofs": 0,
+    "calls": 17,
+    "seconds": 10.6
+   },
+   {
+    "setting": 0.1,
+    "proofs": 0,
+    "calls": 2,
+    "seconds": 0.1
+   },
+   {
+    "setting": 0.1333521432163324,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 0.1778279410038923,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 0.23713737056616552,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 0.31622776601683794,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 0.4216965034285822,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 0.5623413251903491,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 0.7498942093324559,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   },
+   {
+    "setting": 1.0,
+    "proofs": 0,
+    "calls": 0,
+    "seconds": 0.0
+   }
+  ]
+ },
+ "height_calls": {
+  "lts_uniform": 13.121951219512194,
+  "lts_memory": 22.926829268292682,
+  "lts_frequency": 23.585365853658537,
+  "lts_learned": 21.341463414634145,
+  "luby_memory": 18.951219512195124,
+  "luby_learned": 16.878048780487806,
+  "lts_mem_k4_l0.25": 22.121951219512194,
+  "lts_mem_k4_l0.5": 22.121951219512194,
+  "lts_mem_k4_l0.75": 23.146341463414632,
+  "lts_mem_k4_l0.9": 23.146341463414632,
+  "lts_mem_k8_l0.25": 22.609756097560975,
+  "lts_mem_k8_l0.5": 22.926829268292682,
+  "lts_mem_k8_l0.75": 23.585365853658537,
+  "lts_mem_k8_l0.9": 23.585365853658537,
+  "lts_mem_k16_l0.25": 23.0,
+  "lts_mem_k16_l0.5": 23.317073170731707,
+  "lts_mem_k16_l0.75": 23.585365853658537,
+  "lts_mem_k16_l0.9": 24.170731707317074,
+  "lts_mem_k32_l0.25": 22.951219512195124,
+  "lts_mem_k32_l0.5": 23.170731707317074,
+  "lts_mem_k32_l0.75": 23.390243902439025,
+  "lts_mem_k32_l0.9": 23.48780487804878,
+  "lts_memory_stop": 20.170731707317074,
+  "pandora_calls": 21.24390243902439,
+  "pandora_seconds": 18.097560975609756,
+  "pandora_bayes": 23.975609756097562,
+  "pandora_split": 19.585365853658537,
+  "lts_memory_theorem_stop": 24.70731707317073
+ },
+ "height_seconds": {
+  "lts_uniform": 11.414634146341463,
+  "lts_memory": 11.682926829268293,
+  "lts_frequency": 13.585365853658537,
+  "lts_learned": 11.609756097560975,
+  "luby_memory": 9.682926829268293,
+  "luby_learned": 11.0,
+  "lts_mem_k4_l0.25": 10.536585365853659,
+  "lts_mem_k4_l0.5": 10.487804878048781,
+  "lts_mem_k4_l0.75": 11.170731707317072,
+  "lts_mem_k4_l0.9": 11.170731707317072,
+  "lts_mem_k8_l0.25": 11.463414634146341,
+  "lts_mem_k8_l0.5": 11.682926829268293,
+  "lts_mem_k8_l0.75": 12.024390243902438,
+  "lts_mem_k8_l0.9": 12.024390243902438,
+  "lts_mem_k16_l0.25": 12.414634146341463,
+  "lts_mem_k16_l0.5": 12.707317073170731,
+  "lts_mem_k16_l0.75": 12.878048780487806,
+  "lts_mem_k16_l0.9": 13.195121951219512,
+  "lts_mem_k32_l0.25": 12.804878048780488,
+  "lts_mem_k32_l0.5": 13.0,
+  "lts_mem_k32_l0.75": 13.195121951219512,
+  "lts_mem_k32_l0.9": 13.21951219512195,
+  "lts_memory_stop": 13.439024390243903,
+  "pandora_calls": 12.512195121951219,
+  "pandora_seconds": 14.487804878048781,
+  "pandora_bayes": 14.804878048780488,
+  "pandora_split": 11.048780487804878,
+  "lts_memory_theorem_stop": 15.048780487804878
+ },
+ "bootstrap": {
+  "lts_uniform - lts_memory": {
+   "mean": -9.848617886178863,
+   "ci95": [
+    -14.793292682926829,
+    -6.289024390243905
+   ]
+  },
+  "lts_uniform - lts_mem_k16_l0.9": {
+   "mean": -11.068211382113823,
+   "ci95": [
+    -16.209756097560977,
+    -7.121951219512195
+   ]
+  },
+  "lts_memory - lts_mem_k16_l0.9": {
+   "mean": -1.2195934959349595,
+   "ci95": [
+    -2.2810975609756103,
+    -0.20670731707317105
+   ]
+  },
+  "lts_frequency - lts_memory": {
+   "mean": 0.6566666666666668,
+   "ci95": [
+    -0.09878048780487807,
+    1.6225609756097548
+   ]
+  },
+  "lts_frequency - lts_mem_k16_l0.9": {
+   "mean": -0.5629268292682926,
+   "ci95": [
+    -1.585365853658537,
+    0.39024390243902474
+   ]
+  },
+  "lts_learned - lts_memory": {
+   "mean": -1.5873170731707318,
+   "ci95": [
+    -3.1463414634146325,
+    -0.3158536585365859
+   ]
+  },
+  "lts_learned - lts_mem_k16_l0.9": {
+   "mean": -2.8069105691056913,
+   "ci95": [
+    -4.573780487804879,
+    -1.084756097560975
+   ]
+  },
+  "luby_memory - lts_memory": {
+   "mean": -4.031463414634146,
+   "ci95": [
+    -6.074390243902438,
+    -2.0963414634146353
+   ]
+  },
+  "luby_memory - lts_mem_k16_l0.9": {
+   "mean": -5.2510569105691065,
+   "ci95": [
+    -7.748170731707315,
+    -2.9871951219512205
+   ]
+  },
+  "luby_learned - lts_memory": {
+   "mean": -6.105609756097561,
+   "ci95": [
+    -8.964024390243901,
+    -3.6432926829268313
+   ]
+  },
+  "luby_learned - lts_mem_k16_l0.9": {
+   "mean": -7.325203252032522,
+   "ci95": [
+    -10.45182926829268,
+    -4.426219512195123
+   ]
+  },
+  "lts_mem_k4_l0.25 - lts_memory": {
+   "mean": -0.8118699186991869,
+   "ci95": [
+    -1.7073170731707297,
+    -0.19512195121951237
+   ]
+  },
+  "lts_mem_k4_l0.25 - lts_mem_k16_l0.9": {
+   "mean": -2.0314634146341466,
+   "ci95": [
+    -3.3579268292682922,
+    -0.8408536585365844
+   ]
+  },
+  "lts_mem_k4_l0.5 - lts_memory": {
+   "mean": -0.8118699186991869,
+   "ci95": [
+    -1.7073170731707297,
+    -0.19512195121951237
+   ]
+  },
+  "lts_mem_k4_l0.5 - lts_mem_k16_l0.9": {
+   "mean": -2.0314634146341466,
+   "ci95": [
+    -3.3579268292682922,
+    -0.8408536585365844
+   ]
+  },
+  "lts_mem_k4_l0.75 - lts_memory": {
+   "mean": 0.16495934959349598,
+   "ci95": [
+    -0.7804878048780495,
+    1.3414634146341449
+   ]
+  },
+  "lts_mem_k4_l0.75 - lts_mem_k16_l0.9": {
+   "mean": -1.0546341463414635,
+   "ci95": [
+    -2.0,
+    -0.20670731707317105
+   ]
+  },
+  "lts_mem_k4_l0.9 - lts_memory": {
+   "mean": 0.16495934959349598,
+   "ci95": [
+    -0.7804878048780495,
+    1.3414634146341449
+   ]
+  },
+  "lts_mem_k4_l0.9 - lts_mem_k16_l0.9": {
+   "mean": -1.0546341463414635,
+   "ci95": [
+    -2.0,
+    -0.20670731707317105
+   ]
+  },
+  "lts_mem_k8_l0.25 - lts_memory": {
+   "mean": -0.31463414634146347,
+   "ci95": [
+    -0.9884146341463419,
+    0.0
+   ]
+  },
+  "lts_mem_k8_l0.25 - lts_mem_k16_l0.9": {
+   "mean": -1.5342276422764232,
+   "ci95": [
+    -2.9152439024390255,
+    -0.3170731707317067
+   ]
+  },
+  "lts_mem_k8_l0.5 - lts_memory": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "lts_mem_k8_l0.5 - lts_mem_k16_l0.9": {
+   "mean": -1.2195934959349595,
+   "ci95": [
+    -2.2810975609756103,
+    -0.20670731707317105
+   ]
+  },
+  "lts_mem_k8_l0.75 - lts_memory": {
+   "mean": 0.6173170731707318,
+   "ci95": [
+    0.0,
+    1.5365853658536572
+   ]
+  },
+  "lts_mem_k8_l0.75 - lts_mem_k16_l0.9": {
+   "mean": -0.6022764227642277,
+   "ci95": [
+    -1.524999999999999,
+    0.09756097560975449
+   ]
+  },
+  "lts_mem_k8_l0.9 - lts_memory": {
+   "mean": 0.6173170731707318,
+   "ci95": [
+    0.0,
+    1.5365853658536572
+   ]
+  },
+  "lts_mem_k8_l0.9 - lts_mem_k16_l0.9": {
+   "mean": -0.6022764227642277,
+   "ci95": [
+    -1.524999999999999,
+    0.09756097560975449
+   ]
+  },
+  "lts_mem_k16_l0.25 - lts_memory": {
+   "mean": 0.05138211382113821,
+   "ci95": [
+    -0.8189024390243895,
+    0.7804878048780495
+   ]
+  },
+  "lts_mem_k16_l0.25 - lts_mem_k16_l0.9": {
+   "mean": -1.1682113821138211,
+   "ci95": [
+    -2.234756097560976,
+    -0.26829268292682945
+   ]
+  },
+  "lts_mem_k16_l0.5 - lts_memory": {
+   "mean": 0.36382113821138223,
+   "ci95": [
+    -0.09756097560975618,
+    0.9640243902439005
+   ]
+  },
+  "lts_mem_k16_l0.5 - lts_mem_k16_l0.9": {
+   "mean": -0.8557723577235773,
+   "ci95": [
+    -1.7560975609756113,
+    0.0
+   ]
+  },
+  "lts_mem_k16_l0.75 - lts_memory": {
+   "mean": 0.6239024390243902,
+   "ci95": [
+    -0.09756097560975449,
+    1.4390243902439028
+   ]
+  },
+  "lts_mem_k16_l0.75 - lts_mem_k16_l0.9": {
+   "mean": -0.5956910569105692,
+   "ci95": [
+    -1.464634146341463,
+    0.0
+   ]
+  },
+  "lts_mem_k16_l0.9 - lts_memory": {
+   "mean": 1.2195934959349595,
+   "ci95": [
+    0.2067073170731705,
+    2.28109756097561
+   ]
+  },
+  "lts_mem_k32_l0.25 - lts_memory": {
+   "mean": 0.005203252032520442,
+   "ci95": [
+    -0.8664634146341458,
+    0.7457317073170717
+   ]
+  },
+  "lts_mem_k32_l0.25 - lts_mem_k16_l0.9": {
+   "mean": -1.2143902439024388,
+   "ci95": [
+    -2.3067073170731707,
+    -0.1707317073170742
+   ]
+  },
+  "lts_mem_k32_l0.5 - lts_memory": {
+   "mean": 0.2217073170731708,
+   "ci95": [
+    -0.29268292682926855,
+    0.8048780487804876
+   ]
+  },
+  "lts_mem_k32_l0.5 - lts_mem_k16_l0.9": {
+   "mean": -0.9978861788617887,
+   "ci95": [
+    -1.9152439024390238,
+    -0.04878048780487987
+   ]
+  },
+  "lts_mem_k32_l0.75 - lts_memory": {
+   "mean": 0.4330081300813009,
+   "ci95": [
+    -0.19512195121951237,
+    1.1835365853658537
+   ]
+  },
+  "lts_mem_k32_l0.75 - lts_mem_k16_l0.9": {
+   "mean": -0.7865853658536586,
+   "ci95": [
+    -1.6829268292682933,
+    -0.04878048780487987
+   ]
+  },
+  "lts_mem_k32_l0.9 - lts_memory": {
+   "mean": 0.5289430894308943,
+   "ci95": [
+    -0.04878048780487987,
+    1.256707317073169
+   ]
+  },
+  "lts_mem_k32_l0.9 - lts_mem_k16_l0.9": {
+   "mean": -0.6906504065040652,
+   "ci95": [
+    -1.585365853658537,
+    0.048780487804876316
+   ]
+  },
+  "lts_memory_stop - lts_memory": {
+   "mean": -2.522032520325203,
+   "ci95": [
+    -5.27439024390244,
+    -0.07317073170731803
+   ]
+  },
+  "lts_memory_stop - lts_mem_k16_l0.9": {
+   "mean": -3.7416260162601627,
+   "ci95": [
+    -6.810975609756097,
+    -0.8628048780487827
+   ]
+  },
+  "pandora_calls - lts_memory": {
+   "mean": -1.7245528455284553,
+   "ci95": [
+    -4.173170731707318,
+    0.30670731707316884
+   ]
+  },
+  "pandora_calls - lts_mem_k16_l0.9": {
+   "mean": -2.944146341463415,
+   "ci95": [
+    -5.942073170731706,
+    -0.6829268292682933
+   ]
+  },
+  "pandora_seconds - lts_memory": {
+   "mean": -4.804796747967479,
+   "ci95": [
+    -8.415853658536586,
+    -1.9628048780487797
+   ]
+  },
+  "pandora_seconds - lts_mem_k16_l0.9": {
+   "mean": -6.02439024390244,
+   "ci95": [
+    -10.270731707317072,
+    -2.8652439024390235
+   ]
+  },
+  "pandora_bayes - lts_memory": {
+   "mean": 0.9160162601626018,
+   "ci95": [
+    -0.6225609756097571,
+    2.5737804878048784
+   ]
+  },
+  "pandora_bayes - lts_mem_k16_l0.9": {
+   "mean": -0.30357723577235773,
+   "ci95": [
+    -2.073170731707318,
+    1.2682926829268304
+   ]
+  },
+  "pandora_split - lts_memory": {
+   "mean": -3.2669105691056908,
+   "ci95": [
+    -5.784146341463414,
+    -1.3774390243902452
+   ]
+  },
+  "pandora_split - lts_mem_k16_l0.9": {
+   "mean": -4.486504065040649,
+   "ci95": [
+    -7.409146341463415,
+    -2.240243902439028
+   ]
+  },
+  "lts_memory_theorem_stop - lts_memory": {
+   "mean": 1.7472357723577239,
+   "ci95": [
+    0.8652439024390239,
+    2.744512195121949
+   ]
+  },
+  "lts_memory_theorem_stop - lts_mem_k16_l0.9": {
+   "mean": 0.5276422764227642,
+   "ci95": [
+    -0.6841463414634151,
+    1.768902439024389
+   ]
+  }
+ },
+ "best_memory_setting": "lts_mem_k16_l0.9"
+}
